@@ -2,7 +2,6 @@
 // Dedicated native SCAI long-form blog article renderer for blog/[slug].
 import React from "react";
 import Link from "next/link";
-import "@/app/scai-article.css";
 import { DynamicPostFeed } from "@/components/sections/DynamicPostFeed";
 
 export interface PostData {
@@ -94,14 +93,6 @@ export function PostTemplate({ data }: { data: PostData }) {
           />
         ) : (
           <article className="scai-wrapper">
-            <header className="scai-header">
-              <nav aria-label="Breadcrumb" className="scai-breadcrumb">
-                <Link href="/">Home</Link>
-                <span>/</span>
-                <Link href="/blog">Blog</Link>
-              </nav>
-              <h1 className="scai-h1">{data.title}</h1>
-            </header>
             {safeFeaturedImg ? (
               <figure className="scai-featured-image">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
