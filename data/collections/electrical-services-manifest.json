@@ -1,0 +1,68 @@
+{
+  "postTypeSlug": "electrical-services",
+  "routePrefix": "/electrical-services",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-25T04:59:11.356Z",
+  "posts": [
+    {
+      "id": "19058df6-13d3-4f94-94d9-8ee774285a3b",
+      "title": "Panel Upgrades",
+      "slug": "panel-upgrades",
+      "url": "/electrical-services/panel-upgrades",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Modern electrical panels for safer, stronger power across your home or business.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-25T04:58:21.402Z"
+    },
+    {
+      "id": "477b3d81-0f2d-4ab2-af6b-1068b647b437",
+      "title": "EV Charger Installation",
+      "slug": "ev-charger-installation",
+      "url": "/electrical-services/ev-charger-installation",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Level 2 home charging, installed right the first time. Licensed electricians serving Austin, Round Rock, Cedar Park, Georgetown, and Pflugerville.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-25T04:58:20.360Z"
+    },
+    {
+      "id": "cd6340c5-cc91-4d4f-819a-8556f4ca0a61",
+      "title": "Recessed Lighting",
+      "slug": "recessed-lighting",
+      "url": "/electrical-services/recessed-lighting",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Clean, modern recessed lighting installed right the first time. Brightline Electrical Co.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-25T04:58:21.526Z"
+    },
+    {
+      "id": "c7f89991-8c1a-4d24-9266-774f2f527ad7",
+      "title": "Whole Home Surge Protection",
+      "slug": "whole-home-surge-protection",
+      "url": "/electrical-services/whole-home-surge-protection",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Shield every outlet, appliance, and device from power surges. Licensed electricians serving Austin and the surrounding communities.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-25T04:58:25.908Z"
+    },
+    {
+      "id": "dbdb1acc-91e4-41fa-8757-061a679c4a0c",
+      "title": "Emergency Electrical Repair",
+      "slug": "emergency-electrical-repair",
+      "url": "/electrical-services/emergency-electrical-repair",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "When power fails or wiring sparks, every minute counts. Brightline Electrical Co.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-25T04:58:27.900Z"
+    }
+  ]
+}

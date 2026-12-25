@@ -1,0 +1,68 @@
+{
+  "postTypeSlug": "service-areas",
+  "routePrefix": "/service-areas",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-25T04:59:11.358Z",
+  "posts": [
+    {
+      "id": "c5e6500c-9817-4980-bc1a-dc002ffbeeed",
+      "title": "Austin, TX",
+      "slug": "austin-tx",
+      "url": "/service-areas/austin-tx",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Licensed electricians serving Austin homeowners and light commercial properties.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-25T04:58:18.667Z"
+    },
+    {
+      "id": "695f5076-1646-4b89-bf09-9bad4931c778",
+      "title": "Round Rock, TX",
+      "slug": "round-rock-tx",
+      "url": "/service-areas/round-rock-tx",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Licensed electricians serving Round Rock homes and light commercial spaces with panel upgrades, EV chargers, lighting, and same-day troubleshooting.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-25T04:58:20.155Z"
+    },
+    {
+      "id": "c7fdc357-8340-4cd7-ac05-17ed719e8aa2",
+      "title": "Cedar Park, TX",
+      "slug": "cedar-park-tx",
+      "url": "/service-areas/cedar-park-tx",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Licensed electricians serving Cedar Park homes and light commercial spaces. Fast scheduling, code-compliant work, and upfront estimates.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-25T04:58:19.487Z"
+    },
+    {
+      "id": "5dcbfc70-ad7d-457e-b6a0-5e4775926aa4",
+      "title": "Georgetown, TX",
+      "slug": "georgetown-tx",
+      "url": "/service-areas/georgetown-tx",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Licensed electricians serving Georgetown homes and light commercial spaces.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-25T04:58:28.360Z"
+    },
+    {
+      "id": "b876f390-d2f3-4110-ba57-3ac914b4e761",
+      "title": "Pflugerville, TX",
+      "slug": "pflugerville-tx",
+      "url": "/service-areas/pflugerville-tx",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Licensed electricians serving Pflugerville homes with panel upgrades, EV chargers, lighting, and same-day troubleshooting.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-25T04:58:24.908Z"
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "id": "b876f390-d2f3-4110-ba57-3ac914b4e761",
+  "title": "Pflugerville, TX",
+  "slug": "pflugerville-tx",
+  "primaryKeyword": "residential in pflugerville",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Schedule a Free Electrical Estimate",
+      "buttonLink": "/contact?service=Residential%20in%20Pflugerville",
+      "buttonText": "Schedule a Free Electrical Estimate",
+      "description": "Ready for panel upgrades, EV charging, or lighting work in Pflugerville? Request your free estimate and get licensed service on your schedule."
+    },
+    "faqs": [
+      {
+        "answer": "We handle panel upgrades, EV charger installation, recessed lighting, whole-home surge protection, outlet and switch repair, ceiling fan mounting, and emergency troubleshooting for Pflugerville homes.",
+        "question": "What residential electrical services do you offer in Pflugerville?"
+      },
+      {
+        "answer": "Not always. During your free estimate we assess your panel's capacity and load. If an upgrade is needed for safe Level 2 charging, we will explain your options and pricing upfront.",
+        "question": "Do I need a panel upgrade before installing an EV charger?"
+      },
+      {
+        "answer": "Yes. Panel upgrades, EV charger circuits, and other major installations are completed to current code with permit-ready documentation for local inspection requirements.",
+        "question": "Do you pull permits for electrical work in Pflugerville?"
+      },
+      {
+        "answer": "We offer same-day options for urgent issues like outages, tripped breakers, or burning smells. Call our team and we will confirm the earliest available arrival window.",
+        "question": "How quickly can you respond to an electrical emergency?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Residential%20in%20Pflugerville",
+      "ctaText": "Schedule a Free Electrical Estimate",
+      "headline": "Residential in Pflugerville",
+      "subheadline": "Licensed electricians serving Pflugerville homes with panel upgrades, EV chargers, lighting, and same-day troubleshooting. Safe, code-compliant work, scheduled around your day."
+    },
+    "phone": "(512) 555-0194",
+    "slots": {
+      "internal_link_austin": "<a href=\"/service-areas/austin-tx\">our Austin, TX service area</a>",
+      "internal_link_contact": "<a href=\"/contact\">contact our team</a>",
+      "internal_link_service_areas": "<a href=\"/service-areas\">view all service areas</a>"
+    },
+    "excerpt": "Licensed electricians serving Pflugerville homes with panel upgrades, EV chargers, lighting, and same-day troubleshooting. Safe, code-compliant work, scheduled ",
+    "process": {
+      "steps": [
+        {
+          "title": "Request an Estimate",
+          "stepNumber": 1,
+          "description": "Call or submit our contact form to describe your project and schedule a free estimate."
+        },
+        {
+          "title": "On-Site Assessment",
+          "stepNumber": 2,
+          "description": "A licensed electrician inspects your system and provides a clear, upfront scope and pricing."
+        },
+        {
+          "title": "Professional Installation",
+          "stepNumber": 3,
+          "description": "We complete the work to current code, keeping your home clean and your schedule intact."
+        },
+        {
+          "title": "Walkthrough & Support",
+          "stepNumber": 4,
+          "description": "We test everything with you, answer questions, and stand behind the finished work."
+        }
+      ],
+      "headline": "How Your Pflugerville Service Works"
+    },
+    "features": [
+      {
+        "title": "Panel Upgrades",
+        "description": "Replace outdated panels with capacity for EVs, HVAC, and modern household loads."
+      },
+      {
+        "title": "EV Charger Install",
+        "description": "Level 2 home charging installed on dedicated circuits, ready for your vehicle."
+      },
+      {
+        "title": "Recessed Lighting",
+        "description": "Clean, dimmable lighting layouts that brighten kitchens, living rooms, and hallways."
+      },
+      {
+        "title": "Surge Protection",
+        "description": "Whole-home surge protection installed at the panel to guard electronics and appliances."
+      },
+      {
+        "title": "Outlet & Switch Repair",
+        "description": "Fix dead outlets, flickering switches, and GFCI issues safely and quickly."
+      },
+      {
+        "title": "Emergency Troubleshooting",
+        "description": "Fast diagnosis for outages, tripped breakers, and burning-smell concerns."
+      }
+    ],
+    "overview": [
+      "Brightline Electrical Co. delivers residential in Pflugerville with a full range of home electrical services, from panel upgrades and EV charger installation to recessed lighting and emergency troubleshooting.",
+      "Pflugerville homeowners get upfront scheduling, licensed electricians, and workmanship built to current code. Explore our offerings below or request a free electrical estimate today."
+    ],
+    "sections": [
+      {
+        "id": "overview",
+        "bullets": [
+          "Electrical panel upgrades for growing households",
+          "Level 2 EV charger installation at home",
+          "Recessed lighting design and installation",
+          "Whole-home surge protection systems",
+          "Outlet, switch, and fixture repair",
+          "Ceiling fan mounting and balancing"
+        ],
+        "eyebrow": "Local Coverage",
+        "heading": "Residential In Pflugerville Overview",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "Our residential in Pflugerville services cover everything homeowners need to keep their electrical systems safe, modern, and ready for today's demands, handled by licensed local electricians."
+        ]
+      },
+      {
+        "id": "whats-included",
+        "bullets": [
+          "Panel upgrades sized for EVs and modern loads",
+          "Dedicated circuits for EV chargers and appliances",
+          "Dimmable recessed lighting in living spaces",
+          "Surge protection at the main panel",
+          "GFCI and AFCI outlet upgrades",
+          "Emergency troubleshooting and safe repairs"
+        ],
+        "eyebrow": "What We Offer",
+        "heading": "Home Electrical Services We Handle",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "Every Pflugerville home project starts with a licensed assessment and a clear, upfront scope, so you know exactly what work happens and why before we begin."
+        ]
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "Licensed, background-checked electricians",
+          "Code-compliant, permit-ready installations",
+          "Upfront pricing before any work begins",
+          "Respectful of your home and schedule",
+          "Fast response for urgent electrical issues"
+        ],
+        "eyebrow": "Why Brightline",
+        "heading": "Why Pflugerville Homeowners Choose Us",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "We treat every Pflugerville home like our own, with clean job sites, permit-ready work, and electricians who explain your options in plain language."
+        ]
+      },
+      {
+        "id": "scheduling",
+        "bullets": [
+          "Free electrical estimates for planned projects",
+          "Convenient appointment windows for homeowners",
+          "Same-day options for urgent troubleshooting",
+          "Clear arrival updates before we head out"
+        ],
+        "eyebrow": "Scheduling",
+        "heading": "Booking Your Pflugerville Service",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Scheduling residential in Pflugerville service is simple. Request a free estimate online or by phone, and we will confirm a arrival window that fits your week."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Austin, TX",
+      "Round Rock, TX",
+      "Cedar Park, TX",
+      "Georgetown, TX",
+      "Pflugerville, TX"
+    ],
+    "sectionImages": [
+      {
+        "sectionId": "overview",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Residential In Pflugerville Overview"
+      },
+      {
+        "sectionId": "whats-included",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Home Electrical Services We Handle"
+      },
+      {
+        "sectionId": "why-us",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Why Pflugerville Homeowners Choose Us"
+      }
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3,
+    "relatedLinks": [
+      {
+        "label": "Recessed Lighting in Pflugerville",
+        "href": "/recessed-lighting-pflugerville",
+        "kind": "local_service"
+      },
+      {
+        "label": "Whole Home Surge Protection in Pflugerville",
+        "href": "/whole-home-surge-protection-pflugerville",
+        "kind": "local_service"
+      },
+      {
+        "label": "Emergency Electrical Repair in Pflugerville",
+        "href": "/emergency-electrical-repair-pflugerville",
+        "kind": "local_service"
+      }
+    ]
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Residential in Pflugerville",
+    "firstH2": "Residential In Pflugerville Overview",
+    "schemas": [
+      {
+        "url": "https://wlr-brightline-electrical-co-354776a7.vercel.app/service-areas/pflugerville-tx",
+        "name": "Residential in Pflugerville",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Brightline Electrical Co.",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "2840 South Congress Avenue, Unit 104, Austin, TX 78704"
+          },
+          "telephone": "(512) 555-0194"
+        },
+        "description": "Residential in pflugerville: clear specifications, transparent pricing, and verified quality. Review the full details, then order or inquire today.",
+        "serviceType": "residential in pflugerville"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What residential electrical services do you offer in Pflugerville?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We handle panel upgrades, EV charger installation, recessed lighting, whole-home surge protection, outlet and switch repair, ceiling fan mounting, and emergency troubleshooting for Pflugerville homes.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do I need a panel upgrade before installing an EV charger?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Not always. During your free estimate we assess your panel's capacity and load. If an upgrade is needed for safe Level 2 charging, we will explain your options and pricing upfront.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you pull permits for electrical work in Pflugerville?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Panel upgrades, EV charger circuits, and other major installations are completed to current code with permit-ready documentation for local inspection requirements.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How quickly can you respond to an electrical emergency?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We offer same-day options for urgent issues like outages, tripped breakers, or burning smells. Call our team and we will confirm the earliest available arrival window.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-brightline-electrical-co-354776a7.vercel.app",
+        "name": "Brightline Electrical Co.",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2840 South Congress Avenue, Unit 104, Austin, TX 78704"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(512) 555-0194",
+        "description": "Residential in pflugerville: clear specifications, transparent pricing, and verified quality. Review the full details, then order or inquire today."
+      }
+    ],
+    "metaTitle": "Residential In Pflugerville | Brightline Electrical Co.",
+    "keywordDensity": 2.47,
+    "primaryKeyword": "residential in pflugerville",
+    "metaDescription": "Residential in pflugerville: clear specifications, transparent pricing, and verified quality. Review the full details, then order or inquire today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-25T04:58:24.908Z"
+}

@@ -1,0 +1,283 @@
+{
+  "id": "cd6340c5-cc91-4d4f-819a-8556f4ca0a61",
+  "title": "Recessed Lighting",
+  "slug": "recessed-lighting",
+  "primaryKeyword": "recessed lighting",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Brighten Your Space With Recessed Lighting",
+      "buttonLink": "/contact?service=Recessed%20Lighting",
+      "buttonText": "Schedule a Free Electrical Estimate",
+      "description": "Get a free, no-pressure estimate from licensed electricians serving Austin and the surrounding communities. Tell us about your project and we will map out the plan."
+    },
+    "faqs": [
+      {
+        "answer": "Yes. Retrofit canless fixtures are designed for finished ceilings, so we install them through small, precise cutouts without tearing down drywall.",
+        "question": "Can recessed lighting be added to an existing ceiling?"
+      },
+      {
+        "answer": "It depends on room size, ceiling height, and how you use the space. During your free estimate we map spacing so light is even without over-lighting.",
+        "question": "How many recessed lights does a room need?"
+      },
+      {
+        "answer": "Absolutely, when the right fixtures are used. We install wet-rated fixtures in showers and insulation-contact (IC) rated housings where ceiling insulation is present.",
+        "question": "Are recessed lights safe in bathrooms or near insulation?"
+      },
+      {
+        "answer": "We serve Austin, TX, Round Rock, TX, Cedar Park, TX, Georgetown, TX, and Pflugerville, TX for recessed lighting and all our electrical services.",
+        "question": "Which areas does Brightline Electrical Co. serve?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Recessed%20Lighting",
+      "ctaText": "Schedule a Free Electrical Estimate",
+      "headline": "Recessed Lighting",
+      "subheadline": "Clean, modern recessed lighting installed right the first time. Brightline Electrical Co. designs and installs canless and housing-based systems across Austin, Round Rock, Cedar Park, Georgetown, and Pflugerville."
+    },
+    "phone": "(512) 555-0194",
+    "slots": {
+      "internalLink1Url": "/electrical-services",
+      "internalLink2Url": "/electrical-services/whole-home-surge-protection",
+      "internalLink3Url": "/contact",
+      "serviceAreasLine": "Proudly serving Austin, TX, Round Rock, TX, Cedar Park, TX, Georgetown, TX, and Pflugerville, TX.",
+      "internalLink1Text": "Explore all of our electrical services",
+      "internalLink2Text": "Protect your new fixtures with whole-home surge protection",
+      "internalLink3Text": "Ready to start? Contact our team"
+    },
+    "excerpt": "Clean, modern recessed lighting installed right the first time. Brightline Electrical Co. designs and installs canless and housing-based systems across Austin, ",
+    "process": {
+      "steps": [
+        {
+          "title": "Free Estimate",
+          "stepNumber": 1,
+          "description": "We visit your property, discuss your goals, and measure the space for an accurate plan."
+        },
+        {
+          "title": "Layout & Proposal",
+          "stepNumber": 2,
+          "description": "You receive a fixture placement plan and clear, itemized pricing before any commitment."
+        },
+        {
+          "title": "Professional Install",
+          "stepNumber": 3,
+          "description": "Licensed electricians wire, cut, and mount fixtures with careful protection of your home."
+        },
+        {
+          "title": "Walkthrough & Support",
+          "stepNumber": 4,
+          "description": "We test every fixture, set your dimmers, clean up, and remain available for follow-up care."
+        }
+      ],
+      "headline": "How Your Recessed Lighting Project Works"
+    },
+    "features": [
+      {
+        "title": "Seamless Ceiling Look",
+        "description": "Flush-mounted fixtures eliminate bulky hardware for a clean, modern finish in any room."
+      },
+      {
+        "title": "Even, Layered Light",
+        "description": "Strategic spacing removes shadows over counters, islands, and work surfaces."
+      },
+      {
+        "title": "Energy-Efficient LEDs",
+        "description": "Modern LED recessed fixtures cut energy use and last far longer than old bulbs."
+      },
+      {
+        "title": "Dimmer Ready",
+        "description": "Control brightness and mood with dimmers or smart switches installed with your system."
+      },
+      {
+        "title": "Code-Compliant Work",
+        "description": "Insulation-contact and wet-rated fixtures installed to current electrical code standards."
+      },
+      {
+        "title": "Minimal Disruption",
+        "description": "Retrofit options mean precise cutouts and tidy work areas, not a demolition project."
+      }
+    ],
+    "overview": [
+      "Recessed lighting transforms dark rooms into bright, open spaces without bulky fixtures. Our licensed electricians plan layout, wiring, and placement for kitchens, living rooms, and light commercial interiors.",
+      "From a single room refresh to a whole-property retrofit, you get a clean ceiling line, even light coverage, and code-compliant work backed by dedicated client care."
+    ],
+    "sections": [
+      {
+        "id": "overview",
+        "bullets": [
+          "New construction and retrofit canless installations",
+          "Kitchen, living room, and hallway layout design",
+          "Dimmer and smart switch integration",
+          "Wet-rated fixtures for showers and covered exteriors",
+          "Trim and color temperature selection guidance",
+          "Light commercial applications for offices and retail"
+        ],
+        "eyebrow": "What We Install",
+        "heading": "Recessed Lighting Overview",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Recessed lighting sits flush with your ceiling for a streamlined look that works in nearly any room. We handle layout design, new wiring or retrofit installation, dimmer controls, and trim selection so the finished result matches how you actually use the space."
+        ]
+      },
+      {
+        "id": "signs",
+        "bullets": [
+          "Dark corners or shadowed countertops in the kitchen",
+          "Outdated dome or fluorescent ceiling fixtures",
+          "Low ceilings where hanging fixtures crowd the room",
+          "Artwork or architectural features you want to highlight",
+          "Flickering or buzzing from aging existing fixtures"
+        ],
+        "eyebrow": "Is It Time?",
+        "heading": "Signs Your Space Needs Better Lighting",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Most homeowners call us when a room feels dim, dated, or hard to work in. If any of these sound familiar, a recessed lighting plan can fix it."
+        ]
+      },
+      {
+        "id": "whats-included",
+        "bullets": [
+          "On-site layout consultation with fixture placement plan",
+          "Licensed electricians handling all wiring and junction work",
+          "Insulation-contact rated fixtures where code requires",
+          "Clean ceiling cutouts with minimal drywall disruption",
+          "Dimmer setup and full walkthrough before we leave",
+          "Work area left clean and debris-free"
+        ],
+        "eyebrow": "The Work",
+        "heading": "What Every Install Includes",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "Every recessed lighting project follows the same disciplined process, so you know exactly what happens on install day and after."
+        ]
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "Licensed, insured electricians on every job",
+          "Free, no-pressure electrical estimates",
+          "Clear pricing before any work begins",
+          "Respectful crews who protect your floors and furniture",
+          "Pair with whole-home surge protection for fixture longevity"
+        ],
+        "eyebrow": "Why Brightline",
+        "heading": "Why Homeowners Choose Brightline",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "We are a local team serving Austin, Round Rock, Cedar Park, Georgetown, and Pflugerville with verified standards and straightforward communication from estimate to final walkthrough."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Austin, TX",
+      "Round Rock, TX",
+      "Cedar Park, TX",
+      "Georgetown, TX",
+      "Pflugerville, TX"
+    ],
+    "sectionImages": [
+      {
+        "sectionId": "overview",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Recessed Lighting Overview"
+      },
+      {
+        "sectionId": "signs",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Signs Your Space Needs Better Lighting"
+      },
+      {
+        "sectionId": "whats-included",
+        "url": "/wlr-placeholder.svg",
+        "alt": "What Every Install Includes"
+      }
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Recessed Lighting",
+    "firstH2": "Recessed Lighting Overview",
+    "schemas": [
+      {
+        "url": "https://wlr-brightline-electrical-co-354776a7.vercel.app/electrical-services/recessed-lighting",
+        "name": "Recessed Lighting",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Brightline Electrical Co.",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "2840 South Congress Avenue, Unit 104, Austin, TX 78704"
+          },
+          "telephone": "(512) 555-0194"
+        },
+        "description": "Recessed lighting: clear specifications, transparent pricing, and verified quality. Review the full details, then order or inquire today. Fast suppo",
+        "serviceType": "recessed lighting"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Can recessed lighting be added to an existing ceiling?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Retrofit canless fixtures are designed for finished ceilings, so we install them through small, precise cutouts without tearing down drywall.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How many recessed lights does a room need?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "It depends on room size, ceiling height, and how you use the space. During your free estimate we map spacing so light is even without over-lighting.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Are recessed lights safe in bathrooms or near insulation?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Absolutely, when the right fixtures are used. We install wet-rated fixtures in showers and insulation-contact (IC) rated housings where ceiling insulation is present.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Which areas does Brightline Electrical Co. serve?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We serve Austin, TX, Round Rock, TX, Cedar Park, TX, Georgetown, TX, and Pflugerville, TX for recessed lighting and all our electrical services.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-brightline-electrical-co-354776a7.vercel.app",
+        "name": "Brightline Electrical Co.",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2840 South Congress Avenue, Unit 104, Austin, TX 78704"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(512) 555-0194",
+        "description": "Recessed lighting: clear specifications, transparent pricing, and verified quality. Review the full details, then order or inquire today. Fast suppo"
+      }
+    ],
+    "metaTitle": "Recessed Lighting | Brightline Electrical Co.",
+    "keywordDensity": 3.23,
+    "primaryKeyword": "recessed lighting",
+    "metaDescription": "Recessed lighting: clear specifications, transparent pricing, and verified quality. Review the full details, then order or inquire today. Fast suppo",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-25T04:58:21.526Z"
+}

@@ -1,0 +1,263 @@
+{
+  "id": "c7f89991-8c1a-4d24-9266-774f2f527ad7",
+  "title": "Whole Home Surge Protection",
+  "slug": "whole-home-surge-protection",
+  "primaryKeyword": "whole-home surge protection",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready to Protect Your Home?",
+      "buttonLink": "/contact?service=Whole%20Home%20Surge%20Protection",
+      "buttonText": "Schedule a Free Electrical Estimate",
+      "description": "Schedule a free electrical estimate and get whole-home surge protection installed by licensed local electricians."
+    },
+    "faqs": [
+      {
+        "answer": "A whole-home device handles the big spikes at the panel. Point-of-use strips can add a second layer for sensitive electronics, but they're optional for most homes.",
+        "question": "Do I still need surge strips with whole-home surge protection?"
+      },
+      {
+        "answer": "Most whole-home surge protection installs are completed in one visit, typically within a few hours, depending on your panel's condition and accessibility.",
+        "question": "How long does installation take?"
+      },
+      {
+        "answer": "Often yes, but we inspect your panel first. If it's outdated or unsafe, we'll recommend a panel upgrade before installing the surge device.",
+        "question": "Will surge protection work with an older electrical panel?"
+      },
+      {
+        "answer": "We serve Austin, Round Rock, Cedar Park, Georgetown, and Pflugerville, TX, with free estimates and fast scheduling across all five communities.",
+        "question": "Which areas do you serve?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Whole%20Home%20Surge%20Protection",
+      "ctaText": "Schedule a Free Electrical Estimate",
+      "headline": "Whole Home Surge Protection",
+      "subheadline": "Shield every outlet, appliance, and device from power surges. Licensed electricians serving Austin and the surrounding communities."
+    },
+    "phone": "(512) 555-0194",
+    "slots": {
+      "internal_links": "/electrical-services, /contact, /electrical-services/emergency-electrical-repair"
+    },
+    "excerpt": "Shield every outlet, appliance, and device from power surges. Licensed electricians serving Austin and the surrounding communities.",
+    "process": {
+      "steps": [
+        {
+          "title": "Free Estimate",
+          "stepNumber": 1,
+          "description": "We assess your panel, grounding, and surge risk, then quote the job upfront."
+        },
+        {
+          "title": "Schedule the Install",
+          "stepNumber": 2,
+          "description": "Pick a convenient appointment window. Most installs are completed in a single visit."
+        },
+        {
+          "title": "Professional Installation",
+          "stepNumber": 3,
+          "description": "A licensed electrician mounts the surge device, verifies grounding, and integrates it with your panel."
+        },
+        {
+          "title": "Test and Walkthrough",
+          "stepNumber": 4,
+          "description": "We test the system, label everything clearly, and confirm your protection is active."
+        }
+      ],
+      "headline": "How Surge Protection Installation Works"
+    },
+    "features": [
+      {
+        "title": "Panel-Level Defense",
+        "description": "Surge protection installed at the electrical panel to guard every circuit in your home or business."
+      },
+      {
+        "title": "Storm-Ready Protection",
+        "description": "Extra defense against the lightning and grid surges common across Central Texas."
+      },
+      {
+        "title": "Code-Compliant Work",
+        "description": "Every installation meets current electrical code and manufacturer specifications."
+      },
+      {
+        "title": "Free Estimates",
+        "description": "Schedule a free electrical estimate with clear, upfront pricing before any work begins."
+      },
+      {
+        "title": "Fast Local Response",
+        "description": "Crews based in Austin, Round Rock, Cedar Park, Georgetown, and Pflugerville."
+      }
+    ],
+    "overview": [
+      "Whole-home surge protection guards your entire electrical system from voltage spikes caused by storms, grid switching, and large appliances. It installs at your panel in a single visit.",
+      "Brightline Electrical Co. serves homeowners and light commercial clients across Austin, Round Rock, Cedar Park, Georgetown, and Pflugerville with code-compliant surge protection and honest, upfront estimates."
+    ],
+    "sections": [
+      {
+        "id": "why-surge-protection",
+        "bullets": [
+          "Defends HVAC, refrigerators, and washers",
+          "Protects EV chargers and smart devices",
+          "Reduces risk after Texas storm season",
+          "Extends the life of expensive electronics",
+          "Covers every circuit, not just one outlet"
+        ],
+        "eyebrow": "Why It Matters",
+        "heading": "Why Whole-Home Surge Protection Pays Off",
+        "layoutHint": "icon-list",
+        "paragraphs": []
+      },
+      {
+        "id": "whats-included",
+        "bullets": [
+          "Panel inspection and load assessment",
+          "Whole-panel surge protective device install",
+          "Grounding and bonding verification",
+          "Labeling and breaker integration",
+          "Post-install surge testing and walkthrough"
+        ],
+        "eyebrow": "What's Included",
+        "heading": "What Your Installation Includes",
+        "layoutHint": "checklist",
+        "paragraphs": []
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "Licensed, insured, background-checked electricians",
+          "Free, no-pressure electrical estimates",
+          "Clean job sites and respectful service",
+          "Fast scheduling across five service areas",
+          "Emergency troubleshooting when you need it"
+        ],
+        "eyebrow": "Why Brightline",
+        "heading": "Licensed Local Electricians You Can Trust",
+        "layoutHint": "card-grid",
+        "paragraphs": []
+      },
+      {
+        "id": "service-areas",
+        "bullets": [
+          "Austin, TX",
+          "Round Rock, TX",
+          "Cedar Park, TX",
+          "Georgetown, TX",
+          "Pflugerville, TX"
+        ],
+        "eyebrow": "Service Areas",
+        "heading": "Surge Protection Across Greater Austin",
+        "layoutHint": "split-image",
+        "paragraphs": []
+      }
+    ],
+    "serviceAreas": [
+      "Austin, TX",
+      "Round Rock, TX",
+      "Cedar Park, TX",
+      "Georgetown, TX",
+      "Pflugerville, TX"
+    ],
+    "sectionImages": [
+      {
+        "sectionId": "why-surge-protection",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Why Whole-Home Surge Protection Pays Off"
+      },
+      {
+        "sectionId": "whats-included",
+        "url": "/wlr-placeholder.svg",
+        "alt": "What Your Installation Includes"
+      },
+      {
+        "sectionId": "why-us",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Licensed Local Electricians You Can Trust"
+      }
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Whole Home Surge Protection",
+    "firstH2": "Whole Home Surge Protection Overview",
+    "schemas": [
+      {
+        "url": "https://wlr-brightline-electrical-co-354776a7.vercel.app/electrical-services/whole-home-surge-protection",
+        "name": "Whole Home Surge Protection",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Brightline Electrical Co.",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "2840 South Congress Avenue, Unit 104, Austin, TX 78704"
+          },
+          "telephone": "(512) 555-0194"
+        },
+        "description": "Whole-home surge protection: clear specifications, transparent pricing, and verified quality. Review the full details, then order or inquire today.",
+        "serviceType": "whole-home surge protection"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Do I still need surge strips with whole-home surge protection?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "A whole-home device handles the big spikes at the panel. Point-of-use strips can add a second layer for sensitive electronics, but they're optional for most homes.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How long does installation take?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most whole-home surge protection installs are completed in one visit, typically within a few hours, depending on your panel's condition and accessibility.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Will surge protection work with an older electrical panel?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Often yes, but we inspect your panel first. If it's outdated or unsafe, we'll recommend a panel upgrade before installing the surge device.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Which areas do you serve?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We serve Austin, Round Rock, Cedar Park, Georgetown, and Pflugerville, TX, with free estimates and fast scheduling across all five communities.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-brightline-electrical-co-354776a7.vercel.app",
+        "name": "Brightline Electrical Co.",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2840 South Congress Avenue, Unit 104, Austin, TX 78704"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(512) 555-0194",
+        "description": "Whole-home surge protection: clear specifications, transparent pricing, and verified quality. Review the full details, then order or inquire today."
+      }
+    ],
+    "metaTitle": "Whole Home Surge Protection | Brightline Electrical Co.",
+    "keywordDensity": 3.24,
+    "primaryKeyword": "whole-home surge protection",
+    "metaDescription": "Whole-home surge protection: clear specifications, transparent pricing, and verified quality. Review the full details, then order or inquire today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-25T04:58:25.908Z"
+}

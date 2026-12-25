@@ -1,0 +1,329 @@
+{
+  "id": "5dcbfc70-ad7d-457e-b6a0-5e4775926aa4",
+  "title": "Georgetown, TX",
+  "slug": "georgetown-tx",
+  "primaryKeyword": "residential in georgetown",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Schedule a Free Electrical Estimate",
+      "buttonLink": "/contact?service=Residential%20in%20Georgetown",
+      "buttonText": "Request a Quote",
+      "description": "Ready for dependable residential in georgetown? Call Brightline Electrical Co. today and get a licensed electrician on your schedule with an upfront quote."
+    },
+    "faqs": [
+      {
+        "answer": "We handle panel upgrades, EV charger installation, recessed lighting, whole-home surge protection, outlet and switch repair, ceiling fan mounting, and emergency troubleshooting for Georgetown homes.",
+        "question": "What residential electrical services do you offer in Georgetown?"
+      },
+      {
+        "answer": "Yes, panel upgrades typically require a permit and inspection. Brightline Electrical Co. pulls the necessary permits and coordinates inspections as part of the job.",
+        "question": "Do I need a permit for a panel upgrade in Georgetown?"
+      },
+      {
+        "answer": "Absolutely. We install dedicated 240V circuits for Level 2 chargers, verify your panel capacity, and mount and test the charger where it is most convenient.",
+        "question": "Can you install an EV charger in my garage?"
+      },
+      {
+        "answer": "Call our office or use the contact form to Schedule a Free Electrical Estimate. We will confirm a visit window and provide an upfront written quote.",
+        "question": "How do I schedule a free electrical estimate?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Residential%20in%20Georgetown",
+      "ctaText": "Request a Quote",
+      "headline": "Residential in Georgetown",
+      "subheadline": "Licensed electricians serving Georgetown homes and light commercial spaces. From panel upgrades to emergency troubleshooting, we get it done right the first time."
+    },
+    "phone": "(512) 555-0194",
+    "slots": {
+      "internal_links": "Explore our full coverage on the /service-areas page, request service through /contact, or view nearby service in /service-areas/pflugerville-tx."
+    },
+    "excerpt": "Licensed electricians serving Georgetown homes and light commercial spaces. From panel upgrades to emergency troubleshooting, we get it done right the first tim",
+    "process": {
+      "steps": [
+        {
+          "title": "Request Your Estimate",
+          "stepNumber": 1,
+          "description": "Call or submit the online form to describe your electrical need and preferred timing."
+        },
+        {
+          "title": "On-Site Assessment",
+          "stepNumber": 2,
+          "description": "A licensed electrician evaluates your panel, wiring, and fixtures, then provides a written quote."
+        },
+        {
+          "title": "Scheduled Installation",
+          "stepNumber": 3,
+          "description": "We complete the work safely, pull permits where required, and keep you informed throughout."
+        },
+        {
+          "title": "Walkthrough And Support",
+          "stepNumber": 4,
+          "description": "We test everything with you, answer questions, and stand behind the completed work."
+        }
+      ],
+      "headline": "How Scheduling Works"
+    },
+    "features": [
+      {
+        "title": "Licensed Local Electricians",
+        "description": "Certified technicians familiar with Georgetown homes, permitting requirements, and area inspection standards."
+      },
+      {
+        "title": "Upfront Pricing",
+        "description": "Clear written quotes before work starts, so you know the full cost with no surprises."
+      },
+      {
+        "title": "Panel Upgrade Experts",
+        "description": "Safe, code-compliant panel replacements sized for modern appliances, EVs, and home office loads."
+      },
+      {
+        "title": "EV Charger Ready",
+        "description": "Dedicated 240V circuits installed for Level 2 home charging, indoors or in the driveway."
+      },
+      {
+        "title": "Emergency Troubleshooting",
+        "description": "Fast diagnosis for outages, tripping breakers, and dangerous wiring symptoms when you call."
+      },
+      {
+        "title": "Clean, Respectful Service",
+        "description": "Shoe covers, contained work areas, and thorough cleanup on every residential visit."
+      }
+    ],
+    "overview": [
+      "Brightline Electrical Co. provides full-service residential in georgetown, covering panel upgrades, EV chargers, lighting, surge protection, and same-day troubleshooting for homeowners.",
+      "Every Georgetown project is handled by licensed, background-checked electricians who show up on time, communicate clearly, and back their work with solid workmanship standards."
+    ],
+    "sections": [
+      {
+        "id": "overview",
+        "bullets": [
+          "Electrical panel upgrades sized for modern loads",
+          "Level 2 EV charger installation at home",
+          "Recessed lighting design and installation",
+          "Whole-home surge protection systems",
+          "Outlet, switch, and ceiling fan repairs",
+          "Emergency troubleshooting when you need it"
+        ],
+        "eyebrow": "Local Coverage",
+        "heading": "Residential In Georgetown Overview",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Georgetown homeowners rely on us for everything from aging breaker panels to new EV charger circuits. We know local permitting steps and neighborhood wiring styles, so projects move smoothly."
+        ]
+      },
+      {
+        "id": "signs",
+        "bullets": [
+          "Breakers tripping repeatedly under normal use",
+          "Flickering or dimming lights on one circuit",
+          "Warm outlets, switches, or scorch marks",
+          "Two-prong outlets or missing GFCI protection",
+          "Panel buzzing, corrosion, or an outdated fuse box",
+          "Planning an EV, hot tub, or remodel load"
+        ],
+        "eyebrow": "Know The Signs",
+        "heading": "When To Call An Electrician",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "Some electrical warning signs should never wait. If you notice any of the issues below in your Georgetown home, schedule a licensed electrician before a small problem becomes a hazard."
+        ]
+      },
+      {
+        "id": "whats-included",
+        "table": {
+          "rows": [
+            [
+              "Panel Upgrade",
+              "New panel, breakers, grounding check",
+              "Older or undersized systems"
+            ],
+            [
+              "EV Charger Install",
+              "Dedicated 240V circuit and charger mount",
+              "Garage or driveway charging"
+            ],
+            [
+              "Recessed Lighting",
+              "Layout, wiring, trim installation",
+              "Kitchens and living spaces"
+            ],
+            [
+              "Surge Protection",
+              "Whole-home suppressor at the panel",
+              "Protecting electronics and appliances"
+            ],
+            [
+              "Emergency Troubleshooting",
+              "Diagnosis and safe same-day fix",
+              "Outages and burning smells"
+            ]
+          ],
+          "headers": [
+            "Service",
+            "Typical Scope",
+            "Best For"
+          ]
+        },
+        "bullets": [
+          "Panel upgrades and breaker replacements",
+          "EV charger circuits and dedicated outlets",
+          "Recessed and fixture lighting upgrades",
+          "Surge protection for the whole home",
+          "Outlet and switch repair or replacement",
+          "Ceiling fan mounting and balancing"
+        ],
+        "eyebrow": "What We Handle",
+        "heading": "Services For Georgetown Homes",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "One call covers the full range of residential in georgetown electrical work, from quick repairs to full panel replacements, all quoted upfront before any work begins."
+        ]
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "Licensed, insured, background-checked electricians",
+          "Upfront quotes with no surprise charges",
+          "Permits and inspections handled for you",
+          "Clean job sites, shoe covers, and tidy wiring",
+          "Responsive scheduling for urgent issues"
+        ],
+        "eyebrow": "Why Brightline",
+        "heading": "The Brightline Difference",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Homeowners choose Brightline Electrical Co. for straightforward pricing, respectful technicians, and code-compliant work that passes inspection the first time in Georgetown."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Austin, TX",
+      "Round Rock, TX",
+      "Cedar Park, TX",
+      "Georgetown, TX",
+      "Pflugerville, TX"
+    ],
+    "sectionImages": [
+      {
+        "sectionId": "overview",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Residential In Georgetown Overview"
+      },
+      {
+        "sectionId": "signs",
+        "url": "/wlr-placeholder.svg",
+        "alt": "When To Call An Electrician"
+      },
+      {
+        "sectionId": "whats-included",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Services For Georgetown Homes"
+      }
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3,
+    "relatedLinks": [
+      {
+        "label": "Recessed Lighting in Georgetown",
+        "href": "/recessed-lighting-georgetown",
+        "kind": "local_service"
+      },
+      {
+        "label": "Whole Home Surge Protection in Georgetown",
+        "href": "/whole-home-surge-protection-georgetown",
+        "kind": "local_service"
+      },
+      {
+        "label": "Emergency Electrical Repair in Georgetown",
+        "href": "/emergency-electrical-repair-georgetown",
+        "kind": "local_service"
+      }
+    ]
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Residential in Georgetown",
+    "firstH2": "Residential In Georgetown Overview",
+    "schemas": [
+      {
+        "url": "https://wlr-brightline-electrical-co-354776a7.vercel.app/service-areas/georgetown-tx",
+        "name": "Residential in Georgetown",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Brightline Electrical Co.",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "2840 South Congress Avenue, Unit 104, Austin, TX 78704"
+          },
+          "telephone": "(512) 555-0194"
+        },
+        "description": "Discover residential in georgetown with Brightline Electrical Co.. Featuring verified standards and dedicated client care in Austin. Call us now.",
+        "serviceType": "residential in georgetown"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What residential electrical services do you offer in Georgetown?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We handle panel upgrades, EV charger installation, recessed lighting, whole-home surge protection, outlet and switch repair, ceiling fan mounting, and emergency troubleshooting for Georgetown homes.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do I need a permit for a panel upgrade in Georgetown?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes, panel upgrades typically require a permit and inspection. Brightline Electrical Co. pulls the necessary permits and coordinates inspections as part of the job.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can you install an EV charger in my garage?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Absolutely. We install dedicated 240V circuits for Level 2 chargers, verify your panel capacity, and mount and test the charger where it is most convenient.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I schedule a free electrical estimate?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Call our office or use the contact form to Schedule a Free Electrical Estimate. We will confirm a visit window and provide an upfront written quote.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-brightline-electrical-co-354776a7.vercel.app",
+        "name": "Brightline Electrical Co.",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2840 South Congress Avenue, Unit 104, Austin, TX 78704"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(512) 555-0194",
+        "description": "Discover residential in georgetown with Brightline Electrical Co.. Featuring verified standards and dedicated client care in Austin. Call us now."
+      }
+    ],
+    "metaTitle": "Residential In Georgetown | Brightline Electrical Co.",
+    "keywordDensity": 2.19,
+    "primaryKeyword": "residential in georgetown",
+    "metaDescription": "Discover residential in georgetown with Brightline Electrical Co.. Featuring verified standards and dedicated client care in Austin. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-25T04:58:28.360Z"
+}

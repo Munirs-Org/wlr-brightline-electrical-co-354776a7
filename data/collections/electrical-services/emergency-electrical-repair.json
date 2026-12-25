@@ -1,0 +1,279 @@
+{
+  "id": "dbdb1acc-91e4-41fa-8757-061a679c4a0c",
+  "title": "Emergency Electrical Repair",
+  "slug": "emergency-electrical-repair",
+  "primaryKeyword": "emergency electrical repair",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Need an Electrician Now?",
+      "buttonLink": "/contact?service=Emergency%20Electrical%20Repair",
+      "buttonText": "Schedule a Free Electrical Estimate",
+      "description": "Don't wait on a burning smell or a dead circuit. Schedule a free electrical estimate or request emergency service from Brightline Electrical Co. today."
+    },
+    "faqs": [
+      {
+        "answer": "Burning smells, sparking outlets, hot panels, partial power loss, or breakers that trip repeatedly all qualify. If you're unsure, call us and we'll help you judge the urgency.",
+        "question": "What counts as an electrical emergency?"
+      },
+      {
+        "answer": "Yes. Brightline Electrical Co. covers Austin, Round Rock, Cedar Park, Georgetown, and Pflugerville with the same licensed emergency repair service.",
+        "question": "Do you serve areas outside Austin?"
+      },
+      {
+        "answer": "In most cases, yes. Our trucks carry common repair parts, and we diagnose before quoting so most emergencies are resolved in a single visit.",
+        "question": "Can you fix the problem on the first visit?"
+      },
+      {
+        "answer": "We'll make the situation safe first, then walk you through repair versus replacement. If an upgrade is needed, see our panel upgrade services for a planned solution.",
+        "question": "What if my electrical panel is the problem?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Emergency%20Electrical%20Repair",
+      "ctaText": "Schedule a Free Electrical Estimate",
+      "headline": "Emergency Electrical Repair",
+      "subheadline": "When power fails or wiring sparks, every minute counts. Brightline Electrical Co. responds fast across Austin, Round Rock, Cedar Park, Georgetown, and Pflugerville."
+    },
+    "phone": "(512) 555-0194",
+    "slots": {
+      "internal_link_contact": "/contact",
+      "internal_link_services": "/electrical-services",
+      "internal_link_panel_upgrades": "/electrical-services/panel-upgrades"
+    },
+    "excerpt": "When power fails or wiring sparks, every minute counts. Brightline Electrical Co. responds fast across Austin, Round Rock, Cedar Park, Georgetown, and Pflugervi",
+    "process": {
+      "steps": [
+        {
+          "title": "Call Us",
+          "stepNumber": 1,
+          "description": "Describe what's happening. We assess urgency over the phone and give immediate safety guidance."
+        },
+        {
+          "title": "Fast Dispatch",
+          "stepNumber": 2,
+          "description": "A licensed electrician is dispatched to your address in Austin, Round Rock, Cedar Park, Georgetown, or Pflugerville."
+        },
+        {
+          "title": "Diagnose and Quote",
+          "stepNumber": 3,
+          "description": "We troubleshoot the failure, explain the cause, and provide upfront pricing before any repair work starts."
+        },
+        {
+          "title": "Repair and Restore",
+          "stepNumber": 4,
+          "description": "We complete the repair to code, restore your power, and recommend any follow-up to prevent repeat issues."
+        }
+      ],
+      "headline": "How an Emergency Call Works"
+    },
+    "features": [
+      {
+        "title": "Rapid Local Response",
+        "description": "Electricians based in the Austin metro, ready to troubleshoot urgent electrical problems across all five service communities."
+      },
+      {
+        "title": "Licensed and Insured",
+        "description": "Every repair is performed by a licensed, insured electrician working to current Texas electrical code standards."
+      },
+      {
+        "title": "Accurate Diagnosis",
+        "description": "We find the true source of the failure, not just the symptom, so the same problem doesn't come back next week."
+      },
+      {
+        "title": "Upfront Pricing",
+        "description": "You approve the scope and cost before work begins. No hidden fees, no pressure, no surprise invoices."
+      },
+      {
+        "title": "Safety First Repairs",
+        "description": "From burning panels to sparking outlets, we make the situation safe before restoring power to your property."
+      },
+      {
+        "title": "Full-Service Support",
+        "description": "If your emergency points to a bigger issue, we handle panel upgrades, rewiring, and surge protection under one roof."
+      }
+    ],
+    "overview": [
+      "Emergency electrical repair is what we do when your home or business can't wait. Flickering power, dead circuits, burning smells, and tripped panels get diagnosed and fixed by licensed electricians.",
+      "Homeowners and light commercial property managers across the Austin metro rely on Brightline for rapid response, honest pricing, and repairs that hold up. Schedule a free electrical estimate today."
+    ],
+    "sections": [
+      {
+        "id": "overview",
+        "bullets": [
+          "Dead outlets, sparking switches, and hot panels",
+          "Partial power loss and repeatedly tripping breakers",
+          "Burning smells, buzzing, or visible scorch marks",
+          "Storm damage and unexpected outage troubleshooting",
+          "Faulty wiring and loose connections made safe",
+          "Emergency lighting and circuit restoration"
+        ],
+        "eyebrow": "What We Handle",
+        "heading": "Emergency Electrical Repair Overview",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "Electrical emergencies rarely announce themselves politely. Our licensed team troubleshoots the source fast, makes the area safe, and restores power with code-compliant repairs built to last."
+        ]
+      },
+      {
+        "id": "warning-signs",
+        "bullets": [
+          "Burning odor near outlets, panels, or appliances",
+          "Outlets or switch plates warm to the touch",
+          "Breakers that trip again and again",
+          "Flickering or dimming lights across rooms",
+          "Buzzing sounds from walls or the panel",
+          "Sparks when plugging in devices"
+        ],
+        "eyebrow": "Know the Signs",
+        "heading": "When to Call an Electrician",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Some electrical problems can wait for a scheduled visit. Others put your property and family at risk right now. If you notice any of these warning signs, treat it as urgent and call us."
+        ]
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "Licensed and insured local electricians",
+          "Clear diagnosis before any repair begins",
+          "Upfront pricing with no surprise charges",
+          "Repairs finished to current electrical code",
+          "Follow-up recommendations to prevent repeat failures"
+        ],
+        "eyebrow": "Why Brightline",
+        "heading": "Licensed Help, Honest Answers",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "You get a licensed, insured electrician who explains what failed, what it costs, and what it takes to prevent it from happening again. No upsells, no mystery fees, no runaround."
+        ]
+      },
+      {
+        "id": "service-area",
+        "bullets": [
+          "Austin, TX",
+          "Round Rock, TX",
+          "Cedar Park, TX",
+          "Georgetown, TX",
+          "Pflugerville, TX"
+        ],
+        "eyebrow": "Where We Work",
+        "heading": "Serving the Austin Metro",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "Our crews cover the greater Austin area daily, so help is never far. If your property sits in one of these communities, we can dispatch a licensed electrician to you."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Austin, TX",
+      "Round Rock, TX",
+      "Cedar Park, TX",
+      "Georgetown, TX",
+      "Pflugerville, TX"
+    ],
+    "sectionImages": [
+      {
+        "sectionId": "overview",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Emergency Electrical Repair Overview"
+      },
+      {
+        "sectionId": "warning-signs",
+        "url": "/wlr-placeholder.svg",
+        "alt": "When to Call an Electrician"
+      },
+      {
+        "sectionId": "why-us",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Licensed Help, Honest Answers"
+      }
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Emergency Electrical Repair",
+    "firstH2": "Emergency Electrical Repair Overview",
+    "schemas": [
+      {
+        "url": "https://wlr-brightline-electrical-co-354776a7.vercel.app/electrical-services/emergency-electrical-repair",
+        "name": "Emergency Electrical Repair",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Brightline Electrical Co.",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "2840 South Congress Avenue, Unit 104, Austin, TX 78704"
+          },
+          "telephone": "(512) 555-0194"
+        },
+        "description": "Emergency electrical repair: clear specifications, transparent pricing, and verified quality. Review the full details, then order or inquire today.",
+        "serviceType": "emergency electrical repair"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What counts as an electrical emergency?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Burning smells, sparking outlets, hot panels, partial power loss, or breakers that trip repeatedly all qualify. If you're unsure, call us and we'll help you judge the urgency.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you serve areas outside Austin?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Brightline Electrical Co. covers Austin, Round Rock, Cedar Park, Georgetown, and Pflugerville with the same licensed emergency repair service.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can you fix the problem on the first visit?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "In most cases, yes. Our trucks carry common repair parts, and we diagnose before quoting so most emergencies are resolved in a single visit.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What if my electrical panel is the problem?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We'll make the situation safe first, then walk you through repair versus replacement. If an upgrade is needed, see our panel upgrade services for a planned solution.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-brightline-electrical-co-354776a7.vercel.app",
+        "name": "Brightline Electrical Co.",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2840 South Congress Avenue, Unit 104, Austin, TX 78704"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(512) 555-0194",
+        "description": "Emergency electrical repair: clear specifications, transparent pricing, and verified quality. Review the full details, then order or inquire today."
+      }
+    ],
+    "metaTitle": "Emergency Electrical Repair | Brightline Electrical Co.",
+    "keywordDensity": 1.52,
+    "primaryKeyword": "emergency electrical repair",
+    "metaDescription": "Emergency electrical repair: clear specifications, transparent pricing, and verified quality. Review the full details, then order or inquire today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-25T04:58:27.900Z"
+}

@@ -1,0 +1,102 @@
+{
+  "panel-upgrades-austin": {
+    "postTypeSlug": "local-services",
+    "singularName": "Local Service",
+    "templateName": "LocalServiceTemplate"
+  },
+  "ev-charger-installation-round-rock": {
+    "postTypeSlug": "local-services",
+    "singularName": "Local Service",
+    "templateName": "LocalServiceTemplate"
+  },
+  "recessed-lighting-round-rock": {
+    "postTypeSlug": "local-services",
+    "singularName": "Local Service",
+    "templateName": "LocalServiceTemplate"
+  },
+  "recessed-lighting-cedar-park": {
+    "postTypeSlug": "local-services",
+    "singularName": "Local Service",
+    "templateName": "LocalServiceTemplate"
+  },
+  "recessed-lighting-georgetown": {
+    "postTypeSlug": "local-services",
+    "singularName": "Local Service",
+    "templateName": "LocalServiceTemplate"
+  },
+  "recessed-lighting-pflugerville": {
+    "postTypeSlug": "local-services",
+    "singularName": "Local Service",
+    "templateName": "LocalServiceTemplate"
+  },
+  "whole-home-surge-protection-austin": {
+    "postTypeSlug": "local-services",
+    "singularName": "Local Service",
+    "templateName": "LocalServiceTemplate"
+  },
+  "whole-home-surge-protection-round-rock": {
+    "postTypeSlug": "local-services",
+    "singularName": "Local Service",
+    "templateName": "LocalServiceTemplate"
+  },
+  "whole-home-surge-protection-cedar-park": {
+    "postTypeSlug": "local-services",
+    "singularName": "Local Service",
+    "templateName": "LocalServiceTemplate"
+  },
+  "whole-home-surge-protection-georgetown": {
+    "postTypeSlug": "local-services",
+    "singularName": "Local Service",
+    "templateName": "LocalServiceTemplate"
+  },
+  "whole-home-surge-protection-pflugerville": {
+    "postTypeSlug": "local-services",
+    "singularName": "Local Service",
+    "templateName": "LocalServiceTemplate"
+  },
+  "emergency-electrical-repair-austin": {
+    "postTypeSlug": "local-services",
+    "singularName": "Local Service",
+    "templateName": "LocalServiceTemplate"
+  },
+  "emergency-electrical-repair-round-rock": {
+    "postTypeSlug": "local-services",
+    "singularName": "Local Service",
+    "templateName": "LocalServiceTemplate"
+  },
+  "emergency-electrical-repair-cedar-park": {
+    "postTypeSlug": "local-services",
+    "singularName": "Local Service",
+    "templateName": "LocalServiceTemplate"
+  },
+  "emergency-electrical-repair-georgetown": {
+    "postTypeSlug": "local-services",
+    "singularName": "Local Service",
+    "templateName": "LocalServiceTemplate"
+  },
+  "emergency-electrical-repair-pflugerville": {
+    "postTypeSlug": "local-services",
+    "singularName": "Local Service",
+    "templateName": "LocalServiceTemplate"
+  },
+  "how-to-choose-panel-upgrades-services": {
+    "postTypeSlug": "blog",
+    "singularName": "Post",
+    "templateName": "PostTemplate"
+  },
+  "panel-upgrades-cost-breakdown": {
+    "postTypeSlug": "blog",
+    "singularName": "Post",
+    "templateName": "PostTemplate"
+  },
+  "panel-upgrades-vs-ev-charger": {
+    "postTypeSlug": "blog",
+    "singularName": "Post",
+    "templateName": "PostTemplate"
+  },
+  "how-to-prepare-for-panel-upgrades": {
+    "postTypeSlug": "blog",
+    "singularName": "Post",
+    "templateName": "PostTemplate"
+  }
+}

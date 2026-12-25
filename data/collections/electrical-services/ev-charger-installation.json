@@ -1,0 +1,282 @@
+{
+  "id": "477b3d81-0f2d-4ab2-af6b-1068b647b437",
+  "title": "EV Charger Installation",
+  "slug": "ev-charger-installation",
+  "primaryKeyword": "ev charger installation",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready to Charge at Home?",
+      "buttonLink": "/contact?service=EV%20Charger%20Installation",
+      "buttonText": "Schedule a Free Electrical Estimate",
+      "description": "Get a free, upfront estimate for your EV charger installation from licensed local electricians. Same-week scheduling is often available across the Austin metro."
+    },
+    "faqs": [
+      {
+        "answer": "Not always. We perform a load calculation during your free estimate. Many Austin-area homes have sufficient capacity, and if an upgrade is needed, we will explain your options clearly.",
+        "question": "Do I need a panel upgrade before installing an EV charger?"
+      },
+      {
+        "answer": "Yes. We install Tesla Wall Connectors, ChargePoint, JuiceBox, Enel X, and universal J1772 chargers, plus hardwired and plug-in models.",
+        "question": "Can you install a Tesla Wall Connector or other brand-specific charger?"
+      },
+      {
+        "answer": "Most installations are completed in a single visit once the permit is in place. Runs with longer conduit distances or panel work may add time, which we confirm in your estimate.",
+        "question": "How long does a typical EV charger installation take?"
+      },
+      {
+        "answer": "Yes. Brightline Electrical Co. files the permit with your local jurisdiction and coordinates the required inspection for every EV charger installation.",
+        "question": "Do you handle the permit and inspection?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=EV%20Charger%20Installation",
+      "ctaText": "Schedule a Free Electrical Estimate",
+      "headline": "EV Charger Installation",
+      "subheadline": "Level 2 home charging, installed right the first time. Licensed electricians serving Austin, Round Rock, Cedar Park, Georgetown, and Pflugerville."
+    },
+    "phone": "(512) 555-0194",
+    "slots": {
+      "heroCtaText": "Schedule a Free Electrical Estimate",
+      "heroEyebrow": "Residential & Light Commercial Electrical",
+      "trustBarText": "Licensed electricians serving Austin, Round Rock, Cedar Park, Georgetown, and Pflugerville",
+      "inlineLinkOne": "Pair your new charger with recessed lighting upgrades: /electrical-services/recessed-lighting",
+      "inlineLinkTwo": "Ready to book? Reach us at /contact",
+      "heroSecondaryLinkUrl": "/electrical-services",
+      "heroSecondaryLinkText": "Explore All Electrical Services"
+    },
+    "excerpt": "Level 2 home charging, installed right the first time. Licensed electricians serving Austin, Round Rock, Cedar Park, Georgetown, and Pflugerville.",
+    "process": {
+      "steps": [
+        {
+          "title": "Free Estimate",
+          "stepNumber": 1,
+          "description": "We assess your panel, parking spot, and driving needs, then quote the full job upfront."
+        },
+        {
+          "title": "Permit & Scheduling",
+          "stepNumber": 2,
+          "description": "We file the electrical permit and schedule installation around your calendar."
+        },
+        {
+          "title": "Installation Day",
+          "stepNumber": 3,
+          "description": "Our electrician runs the dedicated circuit, mounts the charger, and keeps the workspace clean."
+        },
+        {
+          "title": "Test & Walkthrough",
+          "stepNumber": 4,
+          "description": "We verify charging speed, coordinate inspection, and show you how the charger and app work."
+        }
+      ],
+      "headline": "How Your EV Charger Installation Works"
+    },
+    "features": [
+      {
+        "title": "Faster Home Charging",
+        "description": "Level 2 power adds hours of range overnight, so your EV is always ready to go."
+      },
+      {
+        "title": "Code-Compliant Work",
+        "description": "Dedicated circuits, correct breakers, and permitted installs that pass inspection the first time."
+      },
+      {
+        "title": "Panel-Ready Advice",
+        "description": "We verify capacity before installing and recommend panel upgrades only when truly needed."
+      },
+      {
+        "title": "All Charger Brands",
+        "description": "Tesla Wall Connector, ChargePoint, JuiceBox, and universal J1772 units installed with confidence."
+      },
+      {
+        "title": "Indoor or Outdoor",
+        "description": "Weather-rated enclosures and clean conduit routing for garages, driveways, and carports."
+      },
+      {
+        "title": "Upfront Pricing",
+        "description": "Clear estimates before any work begins, with no surprise charges after the fact."
+      }
+    ],
+    "overview": [
+      "Brightline Electrical Co. installs Level 2 EV chargers for homeowners and light commercial properties across the Austin metro. We handle the assessment, permitting, and installation so your charger is safe, fast, and code-compliant.",
+      "Whether you drive a Tesla, Rivian, or any J1772 vehicle, we match the right charger to your panel capacity and daily driving habits. Schedule a free electrical estimate and get a clear, upfront plan."
+    ],
+    "sections": [
+      {
+        "id": "overview",
+        "bullets": [
+          "Level 2 charger installation for all major EV brands",
+          "Dedicated 240-volt circuit run to your garage or driveway",
+          "Panel capacity check before any work begins",
+          "Permit handling and inspection coordination included",
+          "Indoor and outdoor-rated mounting options"
+        ],
+        "eyebrow": "The Basics",
+        "heading": "EV Charger Installation Overview",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "A Level 2 charger adds roughly four to six times faster charging than a standard wall outlet. Our licensed electricians evaluate your panel, wiring, and parking setup, then install a dedicated circuit that keeps your vehicle ready every morning."
+        ]
+      },
+      {
+        "id": "whats-included",
+        "bullets": [
+          "On-site electrical assessment and load calculation",
+          "Charger placement and mounting recommendations",
+          "Permit filing and city inspection scheduling",
+          "Clean conduit routing and tidy finish work",
+          "Full charging test with your vehicle or adapter",
+          "Walkthrough of charger settings and app setup"
+        ],
+        "eyebrow": "What You Get",
+        "heading": "What Your Installation Includes",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "Every EV charger installation follows the same proven process, so you know exactly what happens from the first visit to the final test."
+        ]
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "Licensed, insured electricians on every job",
+          "Upfront pricing before work starts",
+          "Experience with Tesla, ChargePoint, Enel X, and more",
+          "Panel upgrade guidance if your capacity falls short",
+          "Local crews covering Austin and surrounding suburbs"
+        ],
+        "eyebrow": "Why Brightline",
+        "heading": "Why Homeowners Choose Brightline",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "EV charging is only as good as the electrical work behind it. Our team installs to current code, protects your panel, and treats your home like our own."
+        ]
+      },
+      {
+        "id": "service-areas",
+        "bullets": [
+          "Austin, TX",
+          "Round Rock, TX",
+          "Cedar Park, TX",
+          "Georgetown, TX",
+          "Pflugerville, TX"
+        ],
+        "eyebrow": "Where We Work",
+        "heading": "Serving the Austin Metro",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Our crews install EV chargers across Central Texas daily. If you are near one of these communities, a Brightline electrician is already working in your neighborhood."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Austin, TX",
+      "Round Rock, TX",
+      "Cedar Park, TX",
+      "Georgetown, TX",
+      "Pflugerville, TX"
+    ],
+    "sectionImages": [
+      {
+        "sectionId": "overview",
+        "url": "/wlr-placeholder.svg",
+        "alt": "EV Charger Installation Overview"
+      },
+      {
+        "sectionId": "whats-included",
+        "url": "/wlr-placeholder.svg",
+        "alt": "What Your Installation Includes"
+      },
+      {
+        "sectionId": "why-us",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Why Homeowners Choose Brightline"
+      }
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "EV Charger Installation",
+    "firstH2": "EV Charger Installation Overview",
+    "schemas": [
+      {
+        "url": "https://wlr-brightline-electrical-co-354776a7.vercel.app/electrical-services/ev-charger-installation",
+        "name": "EV Charger Installation",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Brightline Electrical Co.",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "2840 South Congress Avenue, Unit 104, Austin, TX 78704"
+          },
+          "telephone": "(512) 555-0194"
+        },
+        "description": "Discover ev charger installation with Brightline Electrical Co.. Featuring verified standards and dedicated client care in Austin. Call us now.",
+        "serviceType": "ev charger installation"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Do I need a panel upgrade before installing an EV charger?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Not always. We perform a load calculation during your free estimate. Many Austin-area homes have sufficient capacity, and if an upgrade is needed, we will explain your options clearly.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can you install a Tesla Wall Connector or other brand-specific charger?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We install Tesla Wall Connectors, ChargePoint, JuiceBox, Enel X, and universal J1772 chargers, plus hardwired and plug-in models.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How long does a typical EV charger installation take?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most installations are completed in a single visit once the permit is in place. Runs with longer conduit distances or panel work may add time, which we confirm in your estimate.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you handle the permit and inspection?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Brightline Electrical Co. files the permit with your local jurisdiction and coordinates the required inspection for every EV charger installation.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-brightline-electrical-co-354776a7.vercel.app",
+        "name": "Brightline Electrical Co.",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2840 South Congress Avenue, Unit 104, Austin, TX 78704"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(512) 555-0194",
+        "description": "Discover ev charger installation with Brightline Electrical Co.. Featuring verified standards and dedicated client care in Austin. Call us now."
+      }
+    ],
+    "metaTitle": "EV Charger Installation | Brightline Electrical Co.",
+    "keywordDensity": 3.01,
+    "primaryKeyword": "ev charger installation",
+    "metaDescription": "Discover ev charger installation with Brightline Electrical Co.. Featuring verified standards and dedicated client care in Austin. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-25T04:58:20.360Z"
+}

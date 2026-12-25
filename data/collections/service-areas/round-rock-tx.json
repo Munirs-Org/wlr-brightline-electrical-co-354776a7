@@ -1,0 +1,337 @@
+{
+  "id": "695f5076-1646-4b89-bf09-9bad4931c778",
+  "title": "Round Rock, TX",
+  "slug": "round-rock-tx",
+  "primaryKeyword": "residential in round rock",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready for Safer Power in Round Rock?",
+      "buttonLink": "/contact?service=Residential%20in%20Round%20Rock",
+      "buttonText": "Schedule a Free Electrical Estimate",
+      "description": "Schedule a free electrical estimate today and get upfront pricing from licensed Round Rock electricians who show up on time and do it right the first time."
+    },
+    "faqs": [
+      {
+        "answer": "We handle panel upgrades, EV charger installation, recessed lighting, whole-home surge protection, outlet and switch repair, ceiling fan mounting, and emergency troubleshooting for Round Rock homes.",
+        "question": "What residential electrical services do you offer in Round Rock?"
+      },
+      {
+        "answer": "Not always. During your free estimate we assess your panel capacity and load. If an upgrade is needed, we handle the permit and inspection process for you.",
+        "question": "Do I need a panel upgrade before installing an EV charger?"
+      },
+      {
+        "answer": "We reserve same-day slots for urgent issues like outages, dead circuits, or burning smells. Call our team and we will prioritize getting an electrician to your door.",
+        "question": "How fast can you respond to an electrical emergency in Round Rock?"
+      },
+      {
+        "answer": "Yes. Brightline serves Round Rock and neighboring communities, including Cedar Park. Visit our service areas page to see full coverage details.",
+        "question": "Do you serve areas near Round Rock?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Residential%20in%20Round%20Rock",
+      "ctaText": "Schedule a Free Electrical Estimate",
+      "headline": "Residential in Round Rock",
+      "subheadline": "Licensed electricians serving Round Rock homes and light commercial spaces with panel upgrades, EV chargers, lighting, and same-day troubleshooting. Safe, code-compliant work, scheduled around your day."
+    },
+    "phone": "(512) 555-0194",
+    "slots": {
+      "heroEyebrow": "Round Rock, TX Service Area",
+      "heroCtaPrimary": "Schedule a Free Electrical Estimate",
+      "breadcrumbLabel": "Service Areas / Round Rock, TX",
+      "contactStripText": "Prefer to talk it through? Reach us anytime through our contact page and a real electrician will follow up fast.",
+      "heroCtaSecondary": "Call Our Round Rock Team",
+      "relatedAreasIntro": "Also serving neighbors across the region, including our Cedar Park, TX service area."
+    },
+    "excerpt": "Licensed electricians serving Round Rock homes and light commercial spaces with panel upgrades, EV chargers, lighting, and same-day troubleshooting. Safe, code-",
+    "process": {
+      "steps": [
+        {
+          "title": "Request Your Estimate",
+          "stepNumber": 1,
+          "description": "Call or submit the online form and describe your electrical need. We respond quickly with available windows."
+        },
+        {
+          "title": "On-Site Assessment",
+          "stepNumber": 2,
+          "description": "A licensed electrician inspects your panel, wiring, or fixture and explains your options in plain language."
+        },
+        {
+          "title": "Approved, Upfront Pricing",
+          "stepNumber": 3,
+          "description": "You get a fixed written quote before work starts. No work begins until you say go."
+        },
+        {
+          "title": "Expert Installation",
+          "stepNumber": 4,
+          "description": "We complete the work to code, test everything, clean up, and walk you through the finished result."
+        }
+      ],
+      "headline": "How Your Round Rock Service Works"
+    },
+    "features": [
+      {
+        "title": "Licensed Local Electricians",
+        "description": "Every Round Rock job is performed by licensed, insured electricians who know local codes and inspection requirements."
+      },
+      {
+        "title": "Same-Day Emergency Help",
+        "description": "Outages, dead circuits, or burning smells get rapid troubleshooting so your home stays safe and powered."
+      },
+      {
+        "title": "EV Charger Ready",
+        "description": "We install Level 2 chargers with dedicated circuits, so your vehicle charges fast and your panel stays protected."
+      },
+      {
+        "title": "Upfront, Honest Pricing",
+        "description": "You approve the price before any work begins. No hourly surprises, no hidden trip fees."
+      },
+      {
+        "title": "Whole-Home Protection",
+        "description": "Panel upgrades and surge protection that safeguard your electronics, appliances, and HVAC from power events."
+      },
+      {
+        "title": "Clean, Tidy Work Sites",
+        "description": "Drop cloths down, shoe covers on, and every job site left as clean as we found it."
+      }
+    ],
+    "overview": [
+      "Brightline Electrical Co. delivers full-service residential in Round Rock, from panel upgrades and EV charger installs to recessed lighting, surge protection, and emergency troubleshooting.",
+      "Every visit is handled by licensed, background-checked electricians who show up on time, explain your options clearly, and leave your home safe, powered, and up to code."
+    ],
+    "sections": [
+      {
+        "id": "overview",
+        "bullets": [
+          "Electrical panel upgrades for growing households",
+          "Level 2 EV charger installation in your garage",
+          "Recessed lighting design and installation",
+          "Whole-home surge protection systems",
+          "Outlet, switch, and ceiling fan repairs",
+          "Emergency troubleshooting with rapid response"
+        ],
+        "eyebrow": "Local Coverage",
+        "heading": "Residential In Round Rock Overview",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "Round Rock homeowners rely on Brightline for everything from aging panels to new EV chargers. We cover the full residential scope, so one trusted team handles every electrical need on your street."
+        ]
+      },
+      {
+        "id": "whats-included",
+        "table": {
+          "rows": [
+            [
+              "Panel upgrade",
+              "Home or light commercial",
+              "Frequent breakers tripping"
+            ],
+            [
+              "EV charger install",
+              "Garage or driveway",
+              "New EV owners"
+            ],
+            [
+              "Recessed lighting",
+              "Kitchens and living areas",
+              "Remodels and refreshes"
+            ],
+            [
+              "Surge protection",
+              "Main electrical panel",
+              "Protecting electronics"
+            ],
+            [
+              "Emergency troubleshooting",
+              "Anywhere on site",
+              "Outages and burning smells"
+            ]
+          ],
+          "headers": [
+            "Service",
+            "Typical Setting",
+            "Best For"
+          ]
+        },
+        "bullets": [
+          "Panel upgrades sized for modern loads",
+          "Dedicated circuits for EV chargers and appliances",
+          "Canless recessed lighting and dimmer controls",
+          "Surge protection installed at the panel",
+          "GFCI and smart outlet replacements",
+          "Balanced ceiling fan mounting and wiring"
+        ],
+        "eyebrow": "What We Handle",
+        "heading": "Services We Bring to Round Rock",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Whether you are remodeling, adding an EV, or chasing a flickering circuit, our crews arrive stocked for the job. Most residential repairs are completed in a single visit."
+        ]
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "Licensed, insured, background-checked electricians",
+          "Upfront pricing with no surprise fees",
+          "Same-day slots for urgent electrical issues",
+          "Permits and inspections handled for you",
+          "Work backed by our workmanship guarantee"
+        ],
+        "eyebrow": "Why Brightline",
+        "heading": "Why Round Rock Calls Us First",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "We treat every Round Rock home like our own: clear pricing before work starts, tidy job sites, and electricians who answer questions without jargon or upsells."
+        ]
+      },
+      {
+        "id": "scheduling",
+        "bullets": [
+          "Free electrical estimates with no obligation",
+          "Morning and afternoon arrival windows",
+          "Text updates when your electrician en route",
+          "Serving Round Rock and surrounding communities"
+        ],
+        "eyebrow": "Booking Made Simple",
+        "heading": "Scheduling Your Round Rock Visit",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Request a free estimate online or by phone, pick a two-hour arrival window, and we handle the rest. Explore our full coverage on the service areas page, including nearby Cedar Park."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Austin, TX",
+      "Round Rock, TX",
+      "Cedar Park, TX",
+      "Georgetown, TX",
+      "Pflugerville, TX"
+    ],
+    "sectionImages": [
+      {
+        "sectionId": "overview",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Residential In Round Rock Overview"
+      },
+      {
+        "sectionId": "whats-included",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Services We Bring to Round Rock"
+      },
+      {
+        "sectionId": "why-us",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Why Round Rock Calls Us First"
+      }
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3,
+    "relatedLinks": [
+      {
+        "label": "EV Charger Installation in Round Rock",
+        "href": "/ev-charger-installation-round-rock",
+        "kind": "local_service"
+      },
+      {
+        "label": "Recessed Lighting in Round Rock",
+        "href": "/recessed-lighting-round-rock",
+        "kind": "local_service"
+      },
+      {
+        "label": "Whole Home Surge Protection in Round Rock",
+        "href": "/whole-home-surge-protection-round-rock",
+        "kind": "local_service"
+      },
+      {
+        "label": "Emergency Electrical Repair in Round Rock",
+        "href": "/emergency-electrical-repair-round-rock",
+        "kind": "local_service"
+      }
+    ]
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Residential in Round Rock",
+    "firstH2": "Residential In Round Rock Overview",
+    "schemas": [
+      {
+        "url": "https://wlr-brightline-electrical-co-354776a7.vercel.app/service-areas/round-rock-tx",
+        "name": "Residential in Round Rock",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Brightline Electrical Co.",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "2840 South Congress Avenue, Unit 104, Austin, TX 78704"
+          },
+          "telephone": "(512) 555-0194"
+        },
+        "description": "Discover residential in round rock with Brightline Electrical Co.. Featuring verified standards and dedicated client care in Austin. Call us now.",
+        "serviceType": "residential in round rock"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What residential electrical services do you offer in Round Rock?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We handle panel upgrades, EV charger installation, recessed lighting, whole-home surge protection, outlet and switch repair, ceiling fan mounting, and emergency troubleshooting for Round Rock homes.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do I need a panel upgrade before installing an EV charger?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Not always. During your free estimate we assess your panel capacity and load. If an upgrade is needed, we handle the permit and inspection process for you.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How fast can you respond to an electrical emergency in Round Rock?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We reserve same-day slots for urgent issues like outages, dead circuits, or burning smells. Call our team and we will prioritize getting an electrician to your door.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you serve areas near Round Rock?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Brightline serves Round Rock and neighboring communities, including Cedar Park. Visit our service areas page to see full coverage details.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-brightline-electrical-co-354776a7.vercel.app",
+        "name": "Brightline Electrical Co.",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2840 South Congress Avenue, Unit 104, Austin, TX 78704"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(512) 555-0194",
+        "description": "Discover residential in round rock with Brightline Electrical Co.. Featuring verified standards and dedicated client care in Austin. Call us now."
+      }
+    ],
+    "metaTitle": "Residential In Round Rock | Brightline Electrical Co.",
+    "keywordDensity": 1.77,
+    "primaryKeyword": "residential in round rock",
+    "metaDescription": "Discover residential in round rock with Brightline Electrical Co.. Featuring verified standards and dedicated client care in Austin. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-25T04:58:20.155Z"
+}

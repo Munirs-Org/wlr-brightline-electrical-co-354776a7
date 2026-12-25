@@ -1,0 +1,312 @@
+{
+  "id": "c7fdc357-8340-4cd7-ac05-17ed719e8aa2",
+  "title": "Cedar Park, TX",
+  "slug": "cedar-park-tx",
+  "primaryKeyword": "residential in cedar park",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Schedule a Free Electrical Estimate",
+      "buttonLink": "/contact?service=Residential%20in%20Cedar%20Park",
+      "buttonText": "Request a Quote",
+      "description": "Ready for reliable residential in Cedar Park? Request your free estimate today and Brightline Electrical Co. will handle the rest."
+    },
+    "faqs": [
+      {
+        "answer": "Yes. Brightline Electric handles urgent issues like outages, burning smells, and tripped panels, with same-day appointments whenever a slot is open.",
+        "question": "Do you offer emergency electrical troubleshooting in Cedar Park?"
+      },
+      {
+        "answer": "Absolutely. We assess your panel capacity, handle permitting, and install Level 2 chargers for most EV brands in a single scheduled visit.",
+        "question": "Can you install a Level 2 EV charger in my garage?"
+      },
+      {
+        "answer": "Frequent breaker trips, flickering lights, an older fuse or 100-amp panel, or adding an EV charger are all common signs it is time to upgrade.",
+        "question": "When does my Cedar Park home need a panel upgrade?"
+      },
+      {
+        "answer": "Yes. We cover Georgetown, TX and the greater Austin area. See our /service-areas page or contact us to confirm your address.",
+        "question": "Do you also serve areas outside Cedar Park?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Residential%20in%20Cedar%20Park",
+      "ctaText": "Request a Quote",
+      "headline": "Residential in Cedar Park",
+      "subheadline": "Licensed electricians serving Cedar Park homes and light commercial spaces. Fast scheduling, code-compliant work, and upfront estimates."
+    },
+    "phone": "(512) 555-0194",
+    "slots": {
+      "internal_link_contact": "Questions before booking? Reach our team at /contact.",
+      "internal_link_georgetown": "Also serving neighbors to the north: see our Georgetown, TX service area.",
+      "internal_link_service_areas": "Browse all of our coverage zones on the /service-areas page."
+    },
+    "excerpt": "Licensed electricians serving Cedar Park homes and light commercial spaces. Fast scheduling, code-compliant work, and upfront estimates.",
+    "process": {
+      "steps": [
+        {
+          "title": "Request Your Estimate",
+          "stepNumber": 1,
+          "description": "Call or book online and tell us what your Cedar Park home needs."
+        },
+        {
+          "title": "On-Site Assessment",
+          "stepNumber": 2,
+          "description": "A licensed electrician inspects, explains options, and provides flat pricing."
+        },
+        {
+          "title": "Scheduled Installation",
+          "stepNumber": 3,
+          "description": "We complete the work, pull permits where required, and keep the site clean."
+        },
+        {
+          "title": "Walkthrough and Follow-Up",
+          "stepNumber": 4,
+          "description": "Test everything together, answer questions, and back the work with our guarantee."
+        }
+      ],
+      "headline": "How Cedar Park Service Works"
+    },
+    "features": [
+      {
+        "title": "Licensed Local Electricians",
+        "description": "Certified technicians who live and work in the Cedar Park area, familiar with local permitting."
+      },
+      {
+        "title": "Upfront Flat Pricing",
+        "description": "You approve a clear written quote before any panel, charger, or lighting work begins."
+      },
+      {
+        "title": "Same-Day Troubleshooting",
+        "description": "Outages, tripped breakers, and dead outlets diagnosed and fixed fast, often same visit."
+      },
+      {
+        "title": "Code-Compliant Workmanship",
+        "description": "Every upgrade installed to current code and scheduled for inspection when required."
+      },
+      {
+        "title": "Whole-Home Surge Protection",
+        "description": "Guard HVAC, electronics, and appliances from Texas grid spikes and storm surges."
+      }
+    ],
+    "overview": [
+      "Brightline Electrical Co. delivers full-service residential in Cedar Park, from panel upgrades and EV chargers to lighting, surge protection, and same-day troubleshooting.",
+      "Cedar Park homeowners and small business owners choose us for clear pricing, tidy workmanship, and electricians who show up on time and finish the job right."
+    ],
+    "sections": [
+      {
+        "id": "services",
+        "bullets": [
+          "Electrical panel upgrades and replacements",
+          "Level 2 EV charger installation",
+          "Recessed and LED lighting installation",
+          "Whole-home surge protection systems",
+          "Outlet, switch, and fixture repair",
+          "Ceiling fan mounting and balancing"
+        ],
+        "eyebrow": "What We Do",
+        "heading": "Residential Electrical Services in Cedar Park",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "Our Cedar Park team covers every common home electrical need, whether you are upgrading an aging panel or adding a Level 2 EV charger in your garage."
+        ]
+      },
+      {
+        "id": "scheduling",
+        "bullets": [
+          "Same-day slots for urgent electrical issues",
+          "Free, no-pressure estimates on upgrades",
+          "Courtesy call-ahead before every visit",
+          "Evening and weekend availability options"
+        ],
+        "eyebrow": "Booking Made Simple",
+        "heading": "Easy Scheduling for Cedar Park Homeowners",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Requesting service in Cedar Park takes minutes. Choose a visit window that fits your week, and we confirm your appointment before the day arrives."
+        ]
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "Licensed, insured, background-checked electricians",
+          "Upfront pricing before any work begins",
+          "Permits and inspections handled for you",
+          "Clean-up guaranteed after every job"
+        ],
+        "eyebrow": "Why Brightline",
+        "heading": "Why Cedar Park Trusts Brightline",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "We treat every Cedar Park home like our own: respectful technicians, clean job sites, and workmanship that passes inspection the first time."
+        ]
+      },
+      {
+        "id": "nearby",
+        "table": {
+          "rows": [
+            [
+              "Cedar Park, TX",
+              "Panels, EV chargers, lighting, repairs",
+              "Same-day options"
+            ],
+            [
+              "Georgetown, TX",
+              "Surge protection, troubleshooting, fans",
+              "Scheduled visits"
+            ],
+            [
+              "Greater Austin",
+              "Full residential and light commercial scope",
+              "Scheduled visits"
+            ]
+          ],
+          "headers": [
+            "Service Area",
+            "Typical Services",
+            "Booking"
+          ]
+        },
+        "bullets": [
+          "Cedar Park neighborhoods and new builds",
+          "Nearby coverage in Georgetown, TX",
+          "Light commercial storefronts and offices",
+          "Explore all areas on our service areas page"
+        ],
+        "eyebrow": "Nearby Coverage",
+        "heading": "Serving Cedar Park and Surrounding Areas",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Cedar Park is one of our core service areas, with crews also covering nearby Georgetown and the greater Austin region for homes and light commercial sites."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Austin, TX",
+      "Round Rock, TX",
+      "Cedar Park, TX",
+      "Georgetown, TX",
+      "Pflugerville, TX"
+    ],
+    "sectionImages": [
+      {
+        "sectionId": "services",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Residential Electrical Services in Cedar Park"
+      },
+      {
+        "sectionId": "scheduling",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Easy Scheduling for Cedar Park Homeowners"
+      },
+      {
+        "sectionId": "why-us",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Why Cedar Park Trusts Brightline"
+      }
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3,
+    "relatedLinks": [
+      {
+        "label": "Recessed Lighting in Cedar Park",
+        "href": "/recessed-lighting-cedar-park",
+        "kind": "local_service"
+      },
+      {
+        "label": "Whole Home Surge Protection in Cedar Park",
+        "href": "/whole-home-surge-protection-cedar-park",
+        "kind": "local_service"
+      },
+      {
+        "label": "Emergency Electrical Repair in Cedar Park",
+        "href": "/emergency-electrical-repair-cedar-park",
+        "kind": "local_service"
+      }
+    ]
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Residential in Cedar Park",
+    "firstH2": "Residential In Cedar Park Overview",
+    "schemas": [
+      {
+        "url": "https://wlr-brightline-electrical-co-354776a7.vercel.app/service-areas/cedar-park-tx",
+        "name": "Residential in Cedar Park",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Brightline Electrical Co.",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "2840 South Congress Avenue, Unit 104, Austin, TX 78704"
+          },
+          "telephone": "(512) 555-0194"
+        },
+        "description": "Discover residential in cedar park with Brightline Electrical Co.. Featuring verified standards and dedicated client care in Austin. Call us now.",
+        "serviceType": "residential in cedar park"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Do you offer emergency electrical troubleshooting in Cedar Park?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Brightline Electric handles urgent issues like outages, burning smells, and tripped panels, with same-day appointments whenever a slot is open.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can you install a Level 2 EV charger in my garage?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Absolutely. We assess your panel capacity, handle permitting, and install Level 2 chargers for most EV brands in a single scheduled visit.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "When does my Cedar Park home need a panel upgrade?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Frequent breaker trips, flickering lights, an older fuse or 100-amp panel, or adding an EV charger are all common signs it is time to upgrade.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you also serve areas outside Cedar Park?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We cover Georgetown, TX and the greater Austin area. See our /service-areas page or contact us to confirm your address.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-brightline-electrical-co-354776a7.vercel.app",
+        "name": "Brightline Electrical Co.",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2840 South Congress Avenue, Unit 104, Austin, TX 78704"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(512) 555-0194",
+        "description": "Discover residential in cedar park with Brightline Electrical Co.. Featuring verified standards and dedicated client care in Austin. Call us now."
+      }
+    ],
+    "metaTitle": "Residential In Cedar Park | Brightline Electrical Co.",
+    "keywordDensity": 1.66,
+    "primaryKeyword": "residential in cedar park",
+    "metaDescription": "Discover residential in cedar park with Brightline Electrical Co.. Featuring verified standards and dedicated client care in Austin. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-25T04:58:19.487Z"
+}

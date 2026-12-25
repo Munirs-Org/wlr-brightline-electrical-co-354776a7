@@ -1,0 +1,56 @@
+{
+  "postTypeSlug": "blog",
+  "routePrefix": "/blog",
+  "includeParentSlug": false,
+  "generatedAt": "2026-12-25T04:59:11.362Z",
+  "posts": [
+    {
+      "id": "9322a1ed-5b4e-4ec8-92a0-e8978064b8b4",
+      "title": "How to Choose Panel Upgrades Services?",
+      "slug": "how-to-choose-panel-upgrades-services",
+      "url": "/how-to-choose-panel-upgrades-services",
+      "categorySlug": "panel-upgrades",
+      "categoryName": "Panel Upgrades",
+      "tags": [],
+      "excerpt": "Learn how to choose panel upgrades services with clear criteria on licensing, load calculations, pricing, and warranty support before you commit.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-25T04:57:42.178Z"
+    },
+    {
+      "id": "3eab24da-0033-4c06-89a6-a43aae74ae16",
+      "title": "Panel Upgrades Cost Breakdown",
+      "slug": "panel-upgrades-cost-breakdown",
+      "url": "/panel-upgrades-cost-breakdown",
+      "categorySlug": "panel-upgrades",
+      "categoryName": "Panel Upgrades",
+      "tags": [],
+      "excerpt": "A clear panel upgrades cost breakdown covering labor, materials, permits, and the factors that determine what homeowners actually pay.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-25T04:57:30.356Z"
+    },
+    {
+      "id": "717e824d-6535-4af9-a84f-c030cdd68666",
+      "title": "Panel Upgrades Vs EV Charger For Modern Homes",
+      "slug": "panel-upgrades-vs-ev-charger",
+      "url": "/panel-upgrades-vs-ev-charger",
+      "categorySlug": "panel-upgrades",
+      "categoryName": "Panel Upgrades",
+      "tags": [],
+      "excerpt": "Choosing between panel upgrades vs ev charger installation depends on your panel capacity, wiring age, and how quickly you need to charge at home.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-25T04:57:32.050Z"
+    },
+    {
+      "id": "fc32e145-0e86-4700-9784-93acd2008c77",
+      "title": "How to Prepare for Panel Upgrades?",
+      "slug": "how-to-prepare-for-panel-upgrades",
+      "url": "/how-to-prepare-for-panel-upgrades",
+      "categorySlug": "ev-charger",
+      "categoryName": "EV Charger",
+      "tags": [],
+      "excerpt": "Preparing for an electrical panel upgrade involves clearing access, planning power downtime, and documenting your circuits so installation day runs smoothly.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-25T04:57:29.401Z"
+    }
+  ]
+}

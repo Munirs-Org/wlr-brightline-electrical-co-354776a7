@@ -1,0 +1,306 @@
+{
+  "id": "c5e6500c-9817-4980-bc1a-dc002ffbeeed",
+  "title": "Austin, TX",
+  "slug": "austin-tx",
+  "primaryKeyword": "residential in austin",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Schedule a Free Electrical Estimate",
+      "buttonLink": "/contact?service=Residential%20in%20Austin",
+      "buttonText": "Schedule a Free Electrical Estimate",
+      "description": "Ready to upgrade your panel, add an EV charger, or fix that flickering outlet? Brightline Electrical Co. makes residential in austin simple, safe, and stress-free."
+    },
+    "faqs": [
+      {
+        "answer": "We handle electrical panel upgrades, EV charger installation, recessed lighting, whole-home surge protection, outlet and switch repair, ceiling fan mounting, and emergency troubleshooting for Austin homes.",
+        "question": "What residential electrical services do you offer in Austin?"
+      },
+      {
+        "answer": "It depends on your panel's capacity and available circuits. During your free estimate, our electrician assesses your panel and recommends the safest setup for Level 2 charging.",
+        "question": "Do I need a panel upgrade before installing an EV charger?"
+      },
+      {
+        "answer": "Yes. If you have flickering lights, dead outlets, tripped breakers, or burning smells, contact us right away and we will troubleshoot the issue as quickly as possible.",
+        "question": "Do you offer emergency electrical troubleshooting in Austin?"
+      },
+      {
+        "answer": "Yes. In addition to Austin, we serve nearby communities including Round Rock. Visit our service areas page or contact us to confirm coverage for your address.",
+        "question": "Do you serve areas outside Austin?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Residential%20in%20Austin",
+      "ctaText": "Schedule a Free Electrical Estimate",
+      "headline": "Residential in Austin",
+      "subheadline": "Licensed electricians serving Austin homeowners and light commercial properties. From panel upgrades to emergency troubleshooting, we keep your power safe and reliable."
+    },
+    "phone": "(512) 555-0194",
+    "slots": {
+      "ctaAnchor": "Schedule a Free Electrical Estimate",
+      "internalLinkContact": "/contact",
+      "internalLinkRoundRock": "/service-areas/round-rock-tx",
+      "internalLinkServiceAreas": "/service-areas"
+    },
+    "excerpt": "Licensed electricians serving Austin homeowners and light commercial properties. From panel upgrades to emergency troubleshooting, we keep your power safe and r",
+    "process": {
+      "steps": [
+        {
+          "title": "Request an Estimate",
+          "stepNumber": 1,
+          "description": "Call or submit our contact form to schedule a free electrical estimate for your Austin home."
+        },
+        {
+          "title": "On-Site Assessment",
+          "stepNumber": 2,
+          "description": "A licensed electrician evaluates your panel, wiring, or fixture needs and explains your options."
+        },
+        {
+          "title": "Professional Installation",
+          "stepNumber": 3,
+          "description": "We complete the work to code, protect your home, and test everything before we leave."
+        },
+        {
+          "title": "Walkthrough and Support",
+          "stepNumber": 4,
+          "description": "Review the finished work with our team and reach out anytime with follow-up questions."
+        }
+      ],
+      "headline": "How Your Austin Project Works"
+    },
+    "features": [
+      {
+        "title": "Panel Upgrades",
+        "description": "Modernize your electrical panel to safely handle today's appliances, EV chargers, and added circuits."
+      },
+      {
+        "title": "EV Charger Install",
+        "description": "Level 2 home charger installation wired correctly, permitted properly, and ready for your vehicle."
+      },
+      {
+        "title": "Surge Protection",
+        "description": "Whole-home surge protection shields your electronics and appliances from damaging voltage spikes."
+      },
+      {
+        "title": "Lighting Expertise",
+        "description": "Recessed lighting and fixture work that brightens your home with clean, professional finishes."
+      },
+      {
+        "title": "Fast Repairs",
+        "description": "Outlet, switch, and emergency troubleshooting handled promptly by licensed Austin electricians."
+      },
+      {
+        "title": "Fan Mounting",
+        "description": "Secure ceiling fan mounting with proper box support, balancing, and switch configuration."
+      }
+    ],
+    "overview": [
+      "Brightline Electrical Co. delivers residential in austin with a full range of electrical services, from panel upgrades and EV charger installation to recessed lighting and surge protection.",
+      "Whether you need a ceiling fan mounted, an outlet repaired, or an emergency troubleshooted, our Austin-based team schedules quickly, works cleanly, and stands behind every job."
+    ],
+    "sections": [
+      {
+        "id": "services",
+        "bullets": [
+          "Electrical panel upgrades for growing power demands",
+          "EV charger installation for home garages and driveways",
+          "Recessed lighting design and installation",
+          "Whole-home surge protection systems",
+          "Outlet and switch repair throughout the house",
+          "Ceiling fan mounting and balancing"
+        ],
+        "eyebrow": "What We Do",
+        "heading": "Residential in Austin Services",
+        "layoutHint": "card-grid",
+        "paragraphs": []
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "Licensed, background-checked electricians on every job",
+          "Upfront explanations before any work begins",
+          "Clean job sites, protected floors and fixtures",
+          "Dedicated client care from scheduling to follow-up",
+          "Familiarity with Austin permitting and code requirements"
+        ],
+        "eyebrow": "Why Brightline",
+        "heading": "Local Care, Verified Standards",
+        "layoutHint": "icon-list",
+        "paragraphs": []
+      },
+      {
+        "id": "scheduling",
+        "bullets": [
+          "Request a free electrical estimate online or by phone",
+          "Flexible appointment windows for busy Austin schedules",
+          "Emergency troubleshooting available for urgent issues",
+          "Clear arrival windows and status updates"
+        ],
+        "eyebrow": "How It Works",
+        "heading": "Scheduling Made Simple",
+        "layoutHint": "checklist",
+        "paragraphs": []
+      },
+      {
+        "id": "areas",
+        "table": {
+          "rows": [
+            [
+              "All service areas",
+              "/service-areas"
+            ],
+            [
+              "Round Rock, TX",
+              "/service-areas/round-rock-tx"
+            ],
+            [
+              "Contact our team",
+              "/contact"
+            ]
+          ],
+          "headers": [
+            "Resource",
+            "Link"
+          ]
+        },
+        "bullets": [
+          "Full residential and light commercial coverage in Austin",
+          "Nearby Round Rock service page available",
+          "Browse all locations on our service areas page",
+          "Not sure if we cover your address? Contact us"
+        ],
+        "eyebrow": "Service Area",
+        "heading": "Proudly Serving Austin",
+        "layoutHint": "split-image",
+        "paragraphs": []
+      }
+    ],
+    "serviceAreas": [
+      "Austin, TX",
+      "Round Rock, TX",
+      "Cedar Park, TX",
+      "Georgetown, TX",
+      "Pflugerville, TX"
+    ],
+    "sectionImages": [
+      {
+        "sectionId": "services",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Residential in Austin Services"
+      },
+      {
+        "sectionId": "why-us",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Local Care, Verified Standards"
+      },
+      {
+        "sectionId": "scheduling",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Scheduling Made Simple"
+      }
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3,
+    "relatedLinks": [
+      {
+        "label": "Panel Upgrades in Austin",
+        "href": "/panel-upgrades-austin",
+        "kind": "local_service"
+      },
+      {
+        "label": "Whole Home Surge Protection in Austin",
+        "href": "/whole-home-surge-protection-austin",
+        "kind": "local_service"
+      },
+      {
+        "label": "Emergency Electrical Repair in Austin",
+        "href": "/emergency-electrical-repair-austin",
+        "kind": "local_service"
+      }
+    ]
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Residential in Austin",
+    "firstH2": "Residential In Austin Overview",
+    "schemas": [
+      {
+        "url": "https://wlr-brightline-electrical-co-354776a7.vercel.app/service-areas/austin-tx",
+        "name": "Residential in Austin",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Brightline Electrical Co.",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "2840 South Congress Avenue, Unit 104, Austin, TX 78704"
+          },
+          "telephone": "(512) 555-0194"
+        },
+        "description": "Discover residential in austin with Brightline Electrical Co.. Featuring verified standards and dedicated client care in Austin. Call us now.",
+        "serviceType": "residential in austin"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What residential electrical services do you offer in Austin?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We handle electrical panel upgrades, EV charger installation, recessed lighting, whole-home surge protection, outlet and switch repair, ceiling fan mounting, and emergency troubleshooting for Austin homes.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do I need a panel upgrade before installing an EV charger?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "It depends on your panel's capacity and available circuits. During your free estimate, our electrician assesses your panel and recommends the safest setup for Level 2 charging.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you offer emergency electrical troubleshooting in Austin?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. If you have flickering lights, dead outlets, tripped breakers, or burning smells, contact us right away and we will troubleshoot the issue as quickly as possible.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you serve areas outside Austin?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. In addition to Austin, we serve nearby communities including Round Rock. Visit our service areas page or contact us to confirm coverage for your address.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-brightline-electrical-co-354776a7.vercel.app",
+        "name": "Brightline Electrical Co.",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2840 South Congress Avenue, Unit 104, Austin, TX 78704"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(512) 555-0194",
+        "description": "Discover residential in austin with Brightline Electrical Co.. Featuring verified standards and dedicated client care in Austin. Call us now."
+      }
+    ],
+    "metaTitle": "Residential In Austin | Brightline Electrical Co.",
+    "keywordDensity": 2.28,
+    "primaryKeyword": "residential in austin",
+    "metaDescription": "Discover residential in austin with Brightline Electrical Co.. Featuring verified standards and dedicated client care in Austin. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-25T04:58:18.667Z"
+}

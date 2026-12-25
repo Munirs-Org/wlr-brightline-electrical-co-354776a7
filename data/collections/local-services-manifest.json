@@ -1,0 +1,248 @@
+{
+  "postTypeSlug": "local-services",
+  "routePrefix": "/local-services",
+  "includeParentSlug": false,
+  "generatedAt": "2026-12-25T04:59:11.360Z",
+  "posts": [
+    {
+      "id": "18a01970-e9d4-4aea-a6d4-4daf250d5150",
+      "title": "Panel Upgrades in Austin",
+      "slug": "panel-upgrades-austin",
+      "url": "/panel-upgrades-austin",
+      "categorySlug": "panel-upgrades",
+      "categoryName": "Panel Upgrades",
+      "tags": [
+        "austin",
+        "panel-upgrades"
+      ],
+      "excerpt": "Brightline Electrical Co. upgrades Austin panels for safer power, more capacity, and code compliance. Free estimates, licensed electricians, fast scheduling.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-25T04:57:27.044Z"
+    },
+    {
+      "id": "a88d459d-16fa-4ba1-ae08-a066b95fffcd",
+      "title": "EV Charger Installation in Round Rock",
+      "slug": "ev-charger-installation-round-rock",
+      "url": "/ev-charger-installation-round-rock",
+      "categorySlug": "ev-charger-installation",
+      "categoryName": "EV Charger Installation",
+      "tags": [
+        "round-rock",
+        "ev-charger-installation"
+      ],
+      "excerpt": "Licensed electricians installing Level 2 home chargers across Round Rock. Fast permits, clean work, and charging that is ready when you are.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-25T04:57:30.128Z"
+    },
+    {
+      "id": "911dd98d-2748-4658-8c2a-60b349db7baa",
+      "title": "Recessed Lighting in Round Rock",
+      "slug": "recessed-lighting-round-rock",
+      "url": "/recessed-lighting-round-rock",
+      "categorySlug": "recessed-lighting",
+      "categoryName": "Recessed Lighting",
+      "tags": [
+        "round-rock",
+        "recessed-lighting"
+      ],
+      "excerpt": "Clean, modern recessed lighting installed by licensed Round Rock electricians. Brightline Electrical Co.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-25T04:57:29.778Z"
+    },
+    {
+      "id": "51e6ef5d-f5f9-4dc4-9cb2-8a00494c849d",
+      "title": "Recessed Lighting in Cedar Park",
+      "slug": "recessed-lighting-cedar-park",
+      "url": "/recessed-lighting-cedar-park",
+      "categorySlug": "recessed-lighting",
+      "categoryName": "Recessed Lighting",
+      "tags": [
+        "cedar-park",
+        "recessed-lighting"
+      ],
+      "excerpt": "Clean, modern recessed lighting installed by licensed Cedar Park electricians. Brighten your home with precision placement and flawless finishes.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-25T04:57:33.854Z"
+    },
+    {
+      "id": "a0ace2b2-7728-4132-b997-548c1cf2e2f2",
+      "title": "Recessed Lighting in Georgetown",
+      "slug": "recessed-lighting-georgetown",
+      "url": "/recessed-lighting-georgetown",
+      "categorySlug": "recessed-lighting",
+      "categoryName": "Recessed Lighting",
+      "tags": [
+        "georgetown",
+        "recessed-lighting"
+      ],
+      "excerpt": "Clean, modern recessed lighting installed by licensed electricians who know Georgetown homes. Brightline Electrical Co.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-25T04:57:40.179Z"
+    },
+    {
+      "id": "e43a9e85-f089-44cd-a7a0-91ef45270aae",
+      "title": "Recessed Lighting in Pflugerville",
+      "slug": "recessed-lighting-pflugerville",
+      "url": "/recessed-lighting-pflugerville",
+      "categorySlug": "recessed-lighting",
+      "categoryName": "Recessed Lighting",
+      "tags": [
+        "pflugerville",
+        "recessed-lighting"
+      ],
+      "excerpt": "Clean, modern recessed lighting installed by licensed Pflugerville electricians. Brighten your home with precision placement and flawless finishes.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-25T04:57:35.744Z"
+    },
+    {
+      "id": "0faddf13-10c6-45b3-91ce-2d4f09cdacf5",
+      "title": "Whole Home Surge Protection in Austin",
+      "slug": "whole-home-surge-protection-austin",
+      "url": "/whole-home-surge-protection-austin",
+      "categorySlug": "whole-home-surge-protection",
+      "categoryName": "Whole Home Surge Protection",
+      "tags": [
+        "austin",
+        "whole-home-surge-protection"
+      ],
+      "excerpt": "Austin storms and grid swings send damaging power spikes through your wiring daily. Brightline Electrical Co.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-25T04:57:42.502Z"
+    },
+    {
+      "id": "a0566005-3a68-4496-b6d5-0576fd5b4e4c",
+      "title": "Whole Home Surge Protection in Round Rock",
+      "slug": "whole-home-surge-protection-round-rock",
+      "url": "/whole-home-surge-protection-round-rock",
+      "categorySlug": "whole-home-surge-protection",
+      "categoryName": "Whole Home Surge Protection",
+      "tags": [
+        "round-rock",
+        "whole-home-surge-protection"
+      ],
+      "excerpt": "Protect every appliance, panel, and device in your Round Rock home from damaging power surges. Brightline Electrical Co.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-25T04:57:44.549Z"
+    },
+    {
+      "id": "723cde5d-e42d-4d2b-b04a-704666ce3c9e",
+      "title": "Whole Home Surge Protection in Cedar Park",
+      "slug": "whole-home-surge-protection-cedar-park",
+      "url": "/whole-home-surge-protection-cedar-park",
+      "categorySlug": "whole-home-surge-protection",
+      "categoryName": "Whole Home Surge Protection",
+      "tags": [
+        "cedar-park",
+        "whole-home-surge-protection"
+      ],
+      "excerpt": "Protect every appliance, device, and circuit in your Cedar Park home with professionally installed surge protection. Brightline Electrical Co.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-25T04:57:48.107Z"
+    },
+    {
+      "id": "1f703b9d-8149-4c17-b9b6-bb60aad6966c",
+      "title": "Whole Home Surge Protection in Georgetown",
+      "slug": "whole-home-surge-protection-georgetown",
+      "url": "/whole-home-surge-protection-georgetown",
+      "categorySlug": "whole-home-surge-protection",
+      "categoryName": "Whole Home Surge Protection",
+      "tags": [
+        "georgetown",
+        "whole-home-surge-protection"
+      ],
+      "excerpt": "Protect every appliance, device, and circuit in your Georgetown home from damaging power surges. Brightline Electrical Co.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-25T04:57:51.857Z"
+    },
+    {
+      "id": "b6f6039a-3039-4e38-92a9-28aec44fdc4a",
+      "title": "Whole Home Surge Protection in Pflugerville",
+      "slug": "whole-home-surge-protection-pflugerville",
+      "url": "/whole-home-surge-protection-pflugerville",
+      "categorySlug": "whole-home-surge-protection",
+      "categoryName": "Whole Home Surge Protection",
+      "tags": [
+        "pflugerville",
+        "whole-home-surge-protection"
+      ],
+      "excerpt": "Protect every appliance, device, and circuit in your Pflugerville home with one whole-home surge protection system.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-25T04:57:52.262Z"
+    },
+    {
+      "id": "00dd7f30-068d-40ba-ac65-d25f5bd2989c",
+      "title": "Emergency Electrical Repair in Austin",
+      "slug": "emergency-electrical-repair-austin",
+      "url": "/emergency-electrical-repair-austin",
+      "categorySlug": "emergency-electrical-repair",
+      "categoryName": "Emergency Electrical Repair",
+      "tags": [
+        "austin",
+        "emergency-electrical-repair"
+      ],
+      "excerpt": "When your power fails or wiring sparks, every minute counts. Brightline Electrical Co.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-25T04:57:54.765Z"
+    },
+    {
+      "id": "6f3cd480-f4e7-498e-b4b9-7dff466bf609",
+      "title": "Emergency Electrical Repair in Round Rock",
+      "slug": "emergency-electrical-repair-round-rock",
+      "url": "/emergency-electrical-repair-round-rock",
+      "categorySlug": "emergency-electrical-repair",
+      "categoryName": "Emergency Electrical Repair",
+      "tags": [
+        "round-rock",
+        "emergency-electrical-repair"
+      ],
+      "excerpt": "Fast, licensed help when your power fails or panels spark. Brightline Electrical Co. answers quickly and restores safe power across Round Rock.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-25T04:57:58.604Z"
+    },
+    {
+      "id": "fd5f0d82-64b8-4596-9b4b-1ad521c2c4a5",
+      "title": "Emergency Electrical Repair in Cedar Park",
+      "slug": "emergency-electrical-repair-cedar-park",
+      "url": "/emergency-electrical-repair-cedar-park",
+      "categorySlug": "emergency-electrical-repair",
+      "categoryName": "Emergency Electrical Repair",
+      "tags": [
+        "cedar-park",
+        "emergency-electrical-repair"
+      ],
+      "excerpt": "When power fails or panels spark, Brightline Electrical Co. responds fast.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-25T04:57:59.295Z"
+    },
+    {
+      "id": "e33210da-4c17-49fe-a3d4-caf4e995eea2",
+      "title": "Emergency Electrical Repair in Georgetown",
+      "slug": "emergency-electrical-repair-georgetown",
+      "url": "/emergency-electrical-repair-georgetown",
+      "categorySlug": "emergency-electrical-repair",
+      "categoryName": "Emergency Electrical Repair",
+      "tags": [
+        "georgetown",
+        "emergency-electrical-repair"
+      ],
+      "excerpt": "When power fails or wiring sparks, Brightline Electrical Co. responds fast.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-25T04:58:00.428Z"
+    },
+    {
+      "id": "8f2123a2-859a-4aac-a4ac-afa98ef95405",
+      "title": "Emergency Electrical Repair in Pflugerville",
+      "slug": "emergency-electrical-repair-pflugerville",
+      "url": "/emergency-electrical-repair-pflugerville",
+      "categorySlug": "emergency-electrical-repair",
+      "categoryName": "Emergency Electrical Repair",
+      "tags": [
+        "pflugerville",
+        "emergency-electrical-repair"
+      ],
+      "excerpt": "When power fails or wiring sparks, Brightline Electrical Co. responds fast.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-25T04:58:07.526Z"
+    }
+  ]
+}

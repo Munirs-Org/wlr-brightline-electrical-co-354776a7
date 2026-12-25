@@ -1,0 +1,305 @@
+{
+  "id": "a88d459d-16fa-4ba1-ae08-a066b95fffcd",
+  "title": "EV Charger Installation in Round Rock",
+  "slug": "ev-charger-installation-round-rock",
+  "primaryKeyword": "ev charger installation in round rock",
+  "categoryId": "959ed759-e71f-4678-ad33-da777bf48f00",
+  "categoryName": "EV Charger Installation",
+  "categorySlug": "ev-charger-installation",
+  "tags": [
+    "round-rock",
+    "ev-charger-installation"
+  ],
+  "content": {
+    "cta": {
+      "headline": "Ready to Charge at Home?",
+      "buttonLink": "/contact?service=EV%20Charger%20Installation%20in%20Round%20Rock",
+      "buttonText": "Schedule a Free Electrical Estimate",
+      "description": "Schedule a free electrical estimate and get a Level 2 EV charger installed by licensed Round Rock electricians."
+    },
+    "faqs": [
+      {
+        "answer": "Not always. We perform a load calculation during your free estimate. If your panel has capacity, we install a dedicated circuit. If not, we can quote a panel upgrade.",
+        "question": "Do I need a panel upgrade before installing an EV charger?"
+      },
+      {
+        "answer": "Most standard installations are completed in a single visit once the permit is approved. Jobs requiring panel work or long conduit runs may take an additional day.",
+        "question": "How long does EV charger installation take in Round Rock?"
+      },
+      {
+        "answer": "Yes. We install customer-provided chargers from any brand, as long as the unit is listed and safe. We can also supply a charger for you.",
+        "question": "Can you install a charger I purchased myself?"
+      },
+      {
+        "answer": "Yes. Brightline Electrical Co. files the permit with the local authority and coordinates the required inspection as part of every installation.",
+        "question": "Do you handle the permit and inspection?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=EV%20Charger%20Installation%20in%20Round%20Rock",
+      "ctaText": "Schedule a Free Electrical Estimate",
+      "headline": "EV Charger Installation in Round Rock",
+      "subheadline": "Licensed electricians installing Level 2 home chargers across Round Rock. Fast permits, clean work, and charging that is ready when you are."
+    },
+    "phone": "(512) 555-0194",
+    "slots": {
+      "heroEyebrow": "Round Rock, TX",
+      "internalLinks": "Home (/) | Contact (/contact) | Round Rock Service Area (/service-areas/round-rock-tx)",
+      "heroCtaPrimary": "Schedule a Free Electrical Estimate",
+      "heroCtaSecondary": "See Our Service Areas"
+    },
+    "excerpt": "Licensed electricians installing Level 2 home chargers across Round Rock. Fast permits, clean work, and charging that is ready when you are.",
+    "process": {
+      "steps": [
+        {
+          "title": "Free Estimate",
+          "stepNumber": 1,
+          "description": "We visit your Round Rock home, assess the panel and parking setup, and quote the job."
+        },
+        {
+          "title": "Permit Filing",
+          "stepNumber": 2,
+          "description": "We prepare and submit the electrical permit and schedule around your timeline."
+        },
+        {
+          "title": "Install Day",
+          "stepNumber": 3,
+          "description": "Our licensed electrician mounts the charger, runs the dedicated circuit, and tests everything."
+        },
+        {
+          "title": "Inspection and Handoff",
+          "stepNumber": 4,
+          "description": "We pass the city inspection, walk you through operation, and answer every question."
+        }
+      ],
+      "headline": "How Your EV Charger Install Works"
+    },
+    "features": [
+      {
+        "title": "Level 2 Expertise",
+        "description": "We install 240-volt Level 2 chargers sized to your vehicle and panel capacity."
+      },
+      {
+        "title": "Permits Handled",
+        "description": "We file the permit and coordinate the city inspection so you never chase paperwork."
+      },
+      {
+        "title": "Panel-Ready Checks",
+        "description": "We verify your panel can handle the load and recommend upgrades only when truly needed."
+      },
+      {
+        "title": "All Brands Supported",
+        "description": "Tesla, ChargePoint, Enel X, Wallbox, and more, supplied or customer-provided."
+      },
+      {
+        "title": "Upfront Pricing",
+        "description": "Free estimate with a fixed scope before any work begins, no surprise charges."
+      },
+      {
+        "title": "Clean Workmanship",
+        "description": "Neat conduit runs, tidy mounting, and a full walkthrough before we leave."
+      }
+    ],
+    "overview": [
+      "Brightline Electrical Co. installs Level 2 EV chargers for Round Rock homeowners who want reliable overnight charging. We handle the panel check, permitting, wiring, and final inspection.",
+      "Whether you drive a Tesla, Ford, or any EV brand, we match the charger to your vehicle and electrical system so you get safe, code-compliant charging at home."
+    ],
+    "sections": [
+      {
+        "id": "overview",
+        "bullets": [
+          "Level 2 charger installation for all EV brands",
+          "Panel capacity check and load calculation",
+          "Permit filing and city inspection handled",
+          "Dedicated circuit and conduit run",
+          "Indoor garage or outdoor wall-mount options",
+          "Charger testing and walkthrough at handoff"
+        ],
+        "eyebrow": "What We Do",
+        "heading": "EV Charger Installation In Round Rock Overview",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "Our Round Rock EV charger installation covers everything from load calculation to the final test drive of your charger. One crew, one visit schedule, no surprises."
+        ]
+      },
+      {
+        "id": "signs",
+        "bullets": [
+          "Overnight charging only gets your EV to 80%",
+          "You rely on public stations too often",
+          "Your panel trips when the car charges",
+          "You bought a second EV for the household",
+          "You want charging ready before a new car arrives"
+        ],
+        "eyebrow": "Is It Time",
+        "heading": "Why Round Rock Homeowners Upgrade",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Trickle charging on a standard outlet adds hours you do not have. A Level 2 charger cuts charging time dramatically and protects your panel from constant strain."
+        ]
+      },
+      {
+        "id": "whats-included",
+        "table": {
+          "rows": [
+            [
+              "Load calculation and panel check",
+              "Yes"
+            ],
+            [
+              "Dedicated circuit installation",
+              "Yes"
+            ],
+            [
+              "Permit and inspection handling",
+              "Yes"
+            ],
+            [
+              "Charger hardware supply or customer-provided",
+              "Either"
+            ],
+            [
+              "Post-install testing and walkthrough",
+              "Yes"
+            ]
+          ],
+          "headers": [
+            "Service Item",
+            "Included"
+          ]
+        },
+        "bullets": [
+          "Free on-site electrical estimate",
+          "Charger placement and mounting",
+          "40 to 60 amp dedicated breaker",
+          "Code-compliant wiring and conduit",
+          "Permit and inspection coordination",
+          "Post-install safety verification"
+        ],
+        "eyebrow": "The Details",
+        "heading": "What Your Installation Includes",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Every install is scoped up front with a free estimate, so you know exactly what happens on install day and what it costs before we start."
+        ]
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "Licensed and insured electricians",
+          "Familiar with Round Rock permitting",
+          "Upfront pricing before work begins",
+          "Clean job sites, respectful crews",
+          "Full-service electrical partner beyond EVs"
+        ],
+        "eyebrow": "Why Brightline",
+        "heading": "Local Electricians You Can Trust",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "We are a Round Rock-area electrical company, not a national franchise. Our licensed electricians know local permitting requirements and treat your home like their own."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Austin, TX",
+      "Round Rock, TX",
+      "Cedar Park, TX",
+      "Georgetown, TX",
+      "Pflugerville, TX"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3,
+    "relatedLinks": [
+      {
+        "label": "All Services in Round Rock, TX",
+        "href": "/service-areas/round-rock-tx",
+        "kind": "service_area"
+      }
+    ],
+    "parentArea": {
+      "title": "Round Rock, TX",
+      "href": "/service-areas/round-rock-tx"
+    }
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "EV Charger Installation in Round Rock",
+    "firstH2": "EV Charger Installation In Round Rock Overview",
+    "schemas": [
+      {
+        "url": "https://wlr-brightline-electrical-co-354776a7.vercel.app/ev-charger-installation-round-rock",
+        "name": "EV Charger Installation in Round Rock",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Brightline Electrical Co.",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "2840 South Congress Avenue, Unit 104, Austin, TX 78704"
+          },
+          "telephone": "(512) 555-0194"
+        },
+        "description": "Ev charger installation in round rock: clear specifications, transparent pricing, and verified quality. Review the full details, then order or i...",
+        "serviceType": "ev charger installation in round rock"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Do I need a panel upgrade before installing an EV charger?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Not always. We perform a load calculation during your free estimate. If your panel has capacity, we install a dedicated circuit. If not, we can quote a panel upgrade.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How long does EV charger installation take in Round Rock?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most standard installations are completed in a single visit once the permit is approved. Jobs requiring panel work or long conduit runs may take an additional day.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can you install a charger I purchased myself?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We install customer-provided chargers from any brand, as long as the unit is listed and safe. We can also supply a charger for you.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you handle the permit and inspection?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Brightline Electrical Co. files the permit with the local authority and coordinates the required inspection as part of every installation.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-brightline-electrical-co-354776a7.vercel.app",
+        "name": "Brightline Electrical Co.",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2840 South Congress Avenue, Unit 104, Austin, TX 78704"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(512) 555-0194",
+        "description": "Ev charger installation in round rock: clear specifications, transparent pricing, and verified quality. Review the full details, then order or i..."
+      }
+    ],
+    "metaTitle": "EV Charger Installation In Round Rock | Brightline",
+    "keywordDensity": 1.55,
+    "primaryKeyword": "ev charger installation in round rock",
+    "metaDescription": "Ev charger installation in round rock: clear specifications, transparent pricing, and verified quality. Review the full details, then order or i...",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-25T04:57:30.128Z"
+}
